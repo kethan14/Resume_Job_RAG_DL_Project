@@ -1,0 +1,149 @@
+Job ID: JD_ML_1
+Job Title: Junior Machine Learning Engineer
+
+JD Snippet:
+**Job Title:** Junior Machine Learning Engineer
+
+**Company Overview:**
+Our company is a leading provider of AI-powered solutions, dedicated to revolutionizing the way businesses operate. We are seeking a talented and motivated Junior Machine Learning Engineer to join our team.
+
+**Responsibilities:**
+
+* Collaborate with data scientists and engineers to design, develop, and deploy machine learning models using Python
+* Develop and maintain predictive models using Scikit-learn and Pandas libraries
+* Implement regression and classification algorithms for various business applications
+* Work closel
+
+Vanilla Cosine Similarity:
+1. R_225 (label=positive) - Score: 0.8019
+2. R_33 (label=positive) - Score: 0.7991
+3. R_234 (label=positive) - Score: 0.7913
+4. R_622 (label=positive) - Score: 0.7833
+5. R_31 (label=partial) - Score: 0.7788
+
+FAISS Cosine Similarity (Inner Product):
+1. R_225 (label=positive) - Score: 0.8019
+2. R_33 (label=positive) - Score: 0.7991
+3. R_234 (label=positive) - Score: 0.7913
+4. R_622 (label=positive) - Score: 0.7833
+5. R_31 (label=partial) - Score: 0.7788
+
+FAISS L2 Distance (Lower is Better):
+1. R_225 (label=positive) - Distance: 0.3962
+2. R_33 (label=positive) - Distance: 0.4017
+3. R_234 (label=positive) - Distance: 0.4173
+4. R_622 (label=positive) - Distance: 0.4334
+5. R_31 (label=partial) - Distance: 0.4423
+
+================================================================================
+Job ID: JD_DS_1
+Job Title: Junior Data Scientist
+
+JD Snippet:
+**Job Title:** Junior Data Scientist
+
+**Company Overview:**
+Our company is a leading provider of data-driven solutions, dedicated to helping businesses make informed decisions through the power of data analysis. We are seeking a talented and motivated Junior Data Scientist to join our team and contribute to the success of our projects.
+
+**Responsibilities:**
+
+* Work closely with cross-functional teams to design and implement data-driven solutions for clients
+* Analyze complex datasets using Python, SQL, and statistical techniques to identify trends and insights
+* Develop and maintain A/B testi
+
+Vanilla Cosine Similarity:
+1. R_6 (label=positive) - Score: 0.8149
+2. R_249 (label=positive) - Score: 0.8100
+3. R_247 (label=positive) - Score: 0.8048
+4. R_7 (label=partial) - Score: 0.7991
+5. R_179 (label=partial) - Score: 0.7981
+
+FAISS Cosine Similarity (Inner Product):
+1. R_6 (label=positive) - Score: 0.8149
+2. R_249 (label=positive) - Score: 0.8100
+3. R_247 (label=positive) - Score: 0.8048
+4. R_7 (label=partial) - Score: 0.7991
+5. R_179 (label=partial) - Score: 0.7981
+
+FAISS L2 Distance (Lower is Better):
+1. R_6 (label=positive) - Distance: 0.3703
+2. R_249 (label=positive) - Distance: 0.3799
+3. R_247 (label=positive) - Distance: 0.3904
+4. R_7 (label=partial) - Distance: 0.4018
+5. R_179 (label=partial) - Distance: 0.4039
+
+================================================================================
+Job ID: JD_NLP_1
+Job Title: NLP Engineer (Entry Level)
+
+JD Snippet:
+**Job Title:** NLP Engineer (Entry Level)
+
+**Company Overview:**
+
+We are a leading technology firm dedicated to revolutionizing the way humans interact with machines. Our mission is to develop innovative Natural Language Processing (NLP) solutions that enable seamless communication between humans and computers. We are seeking a talented and ambitious Entry-Level NLP Engineer to join our team of experts.
+
+**Responsibilities:**
+
+* Design, develop, and deploy NLP models using Python and popular libraries such as Transformers and LLMs
+* Implement text classification techniques for sentiment analys
+
+Vanilla Cosine Similarity:
+1. R_10 (label=positive) - Score: 0.8553
+2. R_11 (label=positive) - Score: 0.8446
+3. R_262 (label=positive) - Score: 0.8417
+4. R_264 (label=positive) - Score: 0.8252
+5. R_269 (label=positive) - Score: 0.8230
+
+FAISS Cosine Similarity (Inner Product):
+1. R_10 (label=positive) - Score: 0.8553
+2. R_11 (label=positive) - Score: 0.8446
+3. R_262 (label=positive) - Score: 0.8417
+4. R_264 (label=positive) - Score: 0.8252
+5. R_269 (label=positive) - Score: 0.8230
+
+FAISS L2 Distance (Lower is Better):
+1. R_10 (label=positive) - Distance: 0.2893
+2. R_11 (label=positive) - Distance: 0.3108
+3. R_262 (label=positive) - Distance: 0.3167
+4. R_264 (label=positive) - Distance: 0.3496
+5. R_269 (label=positive) - Distance: 0.3540
+
+================================================================================
+Job ID: JD_GENAI_1
+Job Title: Generative AI Engineer
+
+JD Snippet:
+**Job Title: Generative AI Engineer**
+
+**Company Overview:**
+Our cutting-edge technology company is seeking a talented Junior Generative AI Engineer to join our innovative team. We are dedicated to pushing the boundaries of artificial intelligence and its applications, and we're looking for someone who shares our passion for generating game-changing ideas.
+
+**Responsibilities:**
+
+* Develop and implement generative models using Large Language Models (LLMs) and Prompt Engineering techniques
+* Design and execute experiments to improve model performance and scalability
+* Collaborate with cross-fun
+
+Vanilla Cosine Similarity:
+1. R_519 (label=positive) - Score: 0.8200
+2. R_15 (label=positive) - Score: 0.8196
+3. R_292 (label=positive) - Score: 0.8188
+4. R_16 (label=positive) - Score: 0.8111
+5. R_697 (label=positive) - Score: 0.8077
+
+FAISS Cosine Similarity (Inner Product):
+1. R_519 (label=positive) - Score: 0.8200
+2. R_15 (label=positive) - Score: 0.8196
+3. R_292 (label=positive) - Score: 0.8188
+4. R_16 (label=positive) - Score: 0.8111
+5. R_697 (label=positive) - Score: 0.8077
+
+FAISS L2 Distance (Lower is Better):
+1. R_519 (label=positive) - Distance: 0.3601
+2. R_15 (label=positive) - Distance: 0.3608
+3. R_292 (label=positive) - Distance: 0.3624
+4. R_16 (label=positive) - Distance: 0.3779
+5. R_697 (label=positive) - Distance: 0.3845
+
+================================================================================

@@ -1,0 +1,1002 @@
+[
+  {
+    "jd_index": 0,
+    "jd_id": "JD_ML_1",
+    "title": "Junior Machine Learning Engineer",
+    "domain": "Machine Learning",
+    "level": "junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_225",
+        "jd_id_for_resume": "JD_ML_1",
+        "label": "positive",
+        "score": 0.8018754720687866,
+        "snippet": "Here is a synthetic resume for a Junior Machine Learning Engineer:\n\n**Summary**\nHighly motivated junior machine learning engineer with strong proficiency in Python, Scikit-learn, and Pandas. Proficient in regression and classification algorithms, with experience developing predictive models.\n\n**Skills**\n\n• Python programming language\n• Scikit-learn library for machine learning\n• Pandas library for data manipulation\n• Regression and classification algorithms (linear regression, logistic regressio"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_33",
+        "jd_id_for_resume": "JD_EXTRA_001",
+        "label": "positive",
+        "score": 0.7991294264793396,
+        "snippet": "Here is a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nHighly motivated machine learning engineer with 5 years of experience in developing predictive models and integrating them into scalable applications. Proficient in Python, Scikit-learn, and PyTorch, with a strong background in regression and classification techniques.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn and PyTorch for machine learning model development\n• Regression and classification tech"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_234",
+        "jd_id_for_resume": "JD_EXTRA_041",
+        "label": "positive",
+        "score": 0.7913376688957214,
+        "snippet": "Here is a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nHighly motivated and experienced Machine Learning Engineer with 4+ years of experience in designing, developing, and implementing machine learning models using Python, Scikit-learn, and PyTorch. Proven track record of improving model performance through experimentation and analysis.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn library for machine learning\n• PyTorch library for deep learning\n• Regres"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_622",
+        "jd_id_for_resume": "JD_EXTRA_001",
+        "label": "positive",
+        "score": 0.7833160758018494,
+        "snippet": "Here is a new synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nResults-driven machine learning expert with 5 years of experience in crafting scalable predictive models. Proficient in Python, TensorFlow, and Keras, with expertise in regression and classification techniques.\n\n**Skills:**\n\n• Python programming language\n• TensorFlow and Keras for machine learning model development\n• Regression and classification techniques (linear regression, logistic regression, decision tr"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_31",
+        "jd_id_for_resume": "JD_EXTRA_001",
+        "label": "partial",
+        "score": 0.7788469791412354,
+        "snippet": "Here's a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary**\nHighly motivated machine learning engineer with 5 years of experience in developing predictive models and integrating them into larger applications. Proficient in Python, with expertise in regression and classification techniques.\n\n**Skills**\n\n• Python programming language\n• Scikit-learn library\n• Regression and classification techniques (linear regression, logistic regression)\n• Data analysis and visualization too"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Scikit-learn library for machine learning\n  • Regression and classification algorithms\n- Missing skills:\n  • Pandas library for data manipulation\n  • Experience with deep learning frameworks like TensorFlow or Keras\n- Explanation: This candidate has strong proficiency in Python, Scikit-learn, and regression/classification algorithms, which aligns well with the job requirements. However, they lack experience with Pandas and deep learning frameworks.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Scikit-learn library for machine learning\n  • Regression and classification algorithms (PyTorch is not a direct match, but still relevant)\n- Missing skills:\n  • Pandas library for data manipulation\n  • Experience with regression and classification techniques (linear regression, logistic regression)\n  • Familiarity with cloud-based platforms like AWS or Google Cloud\n- Explanation: This candidate has experience in machine learning engineering, but their background is more focused on deep learning. They lack proficiency in Pandas, specific regression/classification techniques, and cloud-based platforms.\n- Rank agreement: DISAGREE (this candidate's label is \"positive\", but their skills don't align as well with the job requirements)\n\n**Candidate 3**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Scikit-learn library for machine learning\n  • Regression and classification algorithms\n- Missing skills:\n  • Experience with deep learning frameworks like TensorFlow or Keras\n  • Familiarity with statistical modeling techniques like Bayesian methods or survival analysis\n- Explanation: This candidate has experience in designing, developing, and implementing machine learning models using Python, Scikit-learn, and PyTorch. However, they lack expertise in deep learning frameworks and statistical modeling techniques.\n- Rank agreement: AGREE\n\n**Candidate 4**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • TensorFlow and Keras for machine learning model development\n  • Regression and classification techniques (linear regression, logistic regression)\n- Missing skills:\n  • Scikit-learn library for machine learning\n  • Pandas library for data manipulation\n- Explanation: This candidate has strong proficiency in Python, TensorFlow, and Keras, which aligns well with the job requirements. However, they lack experience with Scikit-learn and Pandas.\n- Rank agreement: AGREE\n\n**Candidate 5**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Scikit-learn library for machine learning\n  • Regression and classification techniques (linear regression, logistic regression)\n- Missing skills:\n  • Experience with deep learning frameworks like TensorFlow or Keras\n  •"
+  },
+  {
+    "jd_index": 1,
+    "jd_id": "JD_DS_1",
+    "title": "Junior Data Scientist",
+    "domain": "Data Science",
+    "level": "junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_6",
+        "jd_id_for_resume": "JD_DS_1",
+        "label": "positive",
+        "score": 0.8148635625839233,
+        "snippet": "Here is a synthetic resume for a Junior Data Scientist candidate:\n\n**Summary:**\nHighly motivated and detail-oriented data analyst with a strong foundation in Python programming, SQL, and statistics. Proficient in designing and implementing data-driven solutions to drive business decisions. Proven ability to analyze complex datasets, develop A/B testing frameworks, and create informative data visualizations.\n\n**Skills:**\n\n* Programming languages: Python (2+ years of experience), SQL\n* Data analys"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_249",
+        "jd_id_for_resume": "JD_EXTRA_044",
+        "label": "positive",
+        "score": 0.8100486993789673,
+        "snippet": "Here is a synthetic resume for a Mid-level Data Scientist:\n\n**Summary**\nHighly motivated and detail-oriented data scientist with 5+ years of experience driving business growth through data-informed decision making. Proficient in Python, SQL, and statistics, with expertise in A/B testing and data visualization.\n\n**Skills**\n\n• Python programming language (Pandas, NumPy, Scikit-learn)\n• SQL and database design\n• Statistics and data modeling techniques\n• A/B testing and experimentation methodologies"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_247",
+        "jd_id_for_resume": "JD_EXTRA_043",
+        "label": "positive",
+        "score": 0.8048232793807983,
+        "snippet": "Here is a synthetic resume for a Junior Data Scientist:\n\n**Summary**\nHighly motivated and detail-oriented data enthusiast with 1 year of experience in data science. Proficient in Python, SQL, and statistics, with a strong passion for data visualization and A/B testing.\n\n**Skills**\n\n* Python programming language\n* SQL and database management\n* Statistical analysis and A/B testing\n* Data visualization (Tableau)\n* Familiarity with machine learning algorithms (scikit-learn)\n* Cloud-based data platfo"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_7",
+        "jd_id_for_resume": "JD_DS_1",
+        "label": "partial",
+        "score": 0.7991104125976562,
+        "snippet": "Here's a synthetic resume for a Junior Data Scientist candidate:\n\n**Summary:**\nHighly motivated data enthusiast with a strong foundation in Python programming and analytical skills. Proficient in extracting insights from large datasets using SQL. Experienced in data visualization tools and Agile development methodologies. Eager to apply my skills and knowledge to drive business decisions as a Junior Data Scientist.\n\n**Skills:**\n\n* Programming: Python (2+ years of experience)\n* Database Managemen"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_179",
+        "jd_id_for_resume": "JD_EXTRA_030",
+        "label": "partial",
+        "score": 0.7980709075927734,
+        "snippet": "Here's a synthetic resume for a Junior Data Engineer (ML-focused) candidate:\n\n**Summary**\nHighly motivated and detail-oriented data enthusiast with 1 year of experience in data analysis. Proficient in Python, SQL, and data visualization tools. Strong analytical skills and ability to learn new technologies quickly.\n\n**Skills**\n\n• Python programming language\n• SQL and database concepts\n• Data visualization tools (e.g., Tableau, Power BI)\n• Familiarity with ETL processes\n• Basic understanding of ma"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  - Strong foundation in Python programming (2+ years of experience)\n  - Proficiency in SQL and ability to write efficient queries\n  - Understanding of statistical concepts and ability to apply them to real-world problems\n- Missing skills:\n  - Familiarity with A/B testing frameworks and techniques\n  - Experience working with large datasets and ability to handle data preprocessing and cleaning tasks\n- Explanation: This candidate has a strong foundation in Python programming, SQL, and statistics, which aligns well with the job requirements. However, they lack experience with A/B testing and handling large datasets.\n- Rank agreement: AGREE"
+  },
+  {
+    "jd_index": 2,
+    "jd_id": "JD_NLP_1",
+    "title": "NLP Engineer (Entry Level)",
+    "domain": "NLP",
+    "level": "junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_10",
+        "jd_id_for_resume": "JD_NLP_1",
+        "label": "positive",
+        "score": 0.8553475141525269,
+        "snippet": "Here is a synthetic resume for an entry-level NLP Engineer:\n\n**Summary:**\nAs a detail-oriented and motivated individual, I've developed a strong foundation in computer science and linguistics. With a passion for Natural Language Processing (NLP), I'm excited to apply my skills and knowledge to drive innovation in the field. Proficient in Python, Transformers, and LLMs, I'm confident in my ability to design, develop, and deploy NLP models.\n\n**Skills:**\n\n* Programming languages: Python (3+ years o"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_11",
+        "jd_id_for_resume": "JD_NLP_1",
+        "label": "positive",
+        "score": 0.8446141481399536,
+        "snippet": "Here is a synthetic resume for an entry-level NLP Engineer:\n\n**Summary:**\n\nHighly motivated and detail-oriented junior NLP engineer with a strong foundation in computer science and linguistics. Proficient in Python programming language and familiar with popular NLP libraries such as Transformers and LLMs. Proven ability to design, develop, and deploy NLP models for various applications.\n\n**Skills:**\n\n* Programming languages: Python (2+ years of experience)\n* NLP frameworks: Transformers, LLMs\n* "
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_262",
+        "jd_id_for_resume": "JD_EXTRA_046",
+        "label": "positive",
+        "score": 0.8416735529899597,
+        "snippet": "Here is a synthetic resume for a Junior NLP Engineer:\n\n**Summary**\nHighly motivated and detail-oriented junior NLP engineer with 2+ years of experience in developing and deploying NLP models using Python and popular libraries such as Transformers. Proficient in text classification, embeddings, and LLMs, with a strong understanding of NLP concepts.\n\n**Skills**\n\n• Python programming language (3+ years)\n• Transformers\n• Large Language Models (LLMs)\n• Text Classification\n• Embeddings\n• Data Preproce"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_264",
+        "jd_id_for_resume": "JD_EXTRA_047",
+        "label": "positive",
+        "score": 0.8252221345901489,
+        "snippet": "Here is a synthetic resume for a Mid-level NLP Engineer:\n\n**Summary:**\nHighly motivated NLP engineer with 5+ years of experience in designing and developing production-ready NLP models. Proficient in Python, Transformers, and LLMs, with expertise in text classification, embeddings, and sentiment analysis.\n\n**Skills:**\n\n• Python programming language\n• Transformers (BERT, RoBERTa)\n• Large Language Models (LLMs)\n• Text classification techniques (sentiment analysis, topic modeling)\n• Embeddings (wor"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_269",
+        "jd_id_for_resume": "JD_EXTRA_048",
+        "label": "positive",
+        "score": 0.823000967502594,
+        "snippet": "Here is a synthetic resume for a Senior NLP Engineer:\n\n**Summary**\nHighly motivated and experienced Senior NLP Engineer with 7+ years of experience in designing, developing, and deploying large-scale NLP models. Proven track record of delivering high-performing NLP solutions using Python, Transformers, and LLMs.\n\n**Skills**\n\n• Python programming language (TensorFlow, PyTorch)\n• Transformers for NLP tasks\n• Large Language Models (LLMs) for text classification\n• Text classification techniques (sen"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Proficiency in Python programming language\n  • Familiarity with Transformers and LLMs\n- Missing skills:\n  • Experience with deep learning frameworks (TensorFlow or PyTorch)\n  • Knowledge of popular NLP libraries like NLTK, spaCy, or gensim\n- Explanation: This candidate has a strong foundation in computer science and linguistics, and is proficient in Python and familiar with Transformers and LLMs. However, they lack experience with deep learning frameworks and popular NLP libraries.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: MEDIUM\n- Matched skills:\n  • Proficiency in Python programming language\n  • Familiarity with Transformers and LLMs\n- Missing skills:\n  • Understanding of text classification techniques (sentiment analysis, topic modeling, named entity recognition)\n  • Strong problem-solving skills and attention to detail\n- Explanation: This candidate has a strong foundation in computer science and linguistics, and is proficient in Python and familiar with Transformers and LLMs. However, they lack experience with specific NLP techniques and soft skills.\n- Rank agreement: DISAGREE\n\n**Candidate 3**\n- Match level: HIGH\n- Matched skills:\n  • Proficiency in Python programming language (3+ years)\n  • Familiarity with Transformers and LLMs\n  • Understanding of text classification, embeddings, and LLMs\n- Missing skills:\n  None\n- Explanation: This candidate has a strong foundation in computer science and linguistics, and is proficient in Python and familiar with Transformers and LLMs. They also have experience with specific NLP techniques.\n- Rank agreement: AGREE\n\n**Candidate 4**\n- Match level: LOW\n- Matched skills:\n  None\n- Missing skills:\n  • Proficiency in Python programming language (required for the role)\n  • Familiarity with Transformers and LLMs\n  • Understanding of text classification, embeddings, and LLMs\n- Explanation: This candidate has too much experience and is not a good fit for an entry-level NLP Engineer position.\n- Rank agreement: DISAGREE\n\n**Candidate 5**\n- Match level: LOW\n- Matched skills:\n  None\n- Missing skills:\n  • Proficiency in Python programming language (required for the role)\n  • Familiarity with Transformers and LLMs\n  • Understanding of text classification, embeddings, and LLMs\n- Explanation: This candidate has too much experience and is not a good fit for an entry-level NLP Engineer position.\n- Rank agreement: DISAGREE"
+  },
+  {
+    "jd_index": 3,
+    "jd_id": "JD_GENAI_1",
+    "title": "Generative AI Engineer",
+    "domain": "Generative AI",
+    "level": "junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_519",
+        "jd_id_for_resume": "JD_GENAI_1",
+        "label": "positive",
+        "score": 0.8199548125267029,
+        "snippet": "Here is a rewritten synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nResults-driven junior engineer with 18 months of experience in generative AI development. Proficient in Large Language Models, Natural Language Processing (NLP), and Python programming language. Strong understanding of cloud-based platforms like AWS and GCP for deploying AI models.\n\n**Skills:**\n\n* Large Language Models for text generation\n* NLP techniques for analyzing and processing natural language data\n* L"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_15",
+        "jd_id_for_resume": "JD_GENAI_1",
+        "label": "positive",
+        "score": 0.8195905685424805,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nDedicated and detail-oriented junior engineer with 18 months of experience in generative AI development. Proficient in Large Language Models (LLMs), Prompt Engineering techniques, and LangChain framework. Strong understanding of Vector Databases and Python programming language. Passionate about staying up-to-date with the latest advancements in AI research.\n\n**Skills:**\n\n* Large Language Models (LLMs)\n* Prompt Engineer"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_292",
+        "jd_id_for_resume": "JD_EXTRA_052",
+        "label": "positive",
+        "score": 0.8187804222106934,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior engineer with 1.5 years of experience working with Large Language Models (LLMs) and LangChain. Proficient in prompt engineering principles and practices, with a strong understanding of vector databases and data structures optimized for large-scale AI model training and deployment.\n\n**Skills:**\n\n• LLMs\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python\n• Java\n• C++\n•"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_16",
+        "jd_id_for_resume": "JD_GENAI_1",
+        "label": "positive",
+        "score": 0.81107497215271,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior generative AI engineer with a strong foundation in programming languages (Python) and familiarity with Large Language Models (LLMs). Proficient in Prompt Engineering techniques, with experience developing conversational AI solutions using LangChain. Proven ability to work independently and collaboratively as part of a team.\n\n**Skills:**\n\n* Programming languages: Python\n* Gene"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_697",
+        "jd_id_for_resume": "JD_EXTRA_052",
+        "label": "positive",
+        "score": 0.8077341914176941,
+        "snippet": "Here is a rewritten synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nInnovative junior engineer with 1.5 years of experience in developing and deploying large-scale AI models using vector databases and LangChain. Skilled in prompt engineering principles, data structures optimization, and Python programming.\n\n**Technical Competencies:**\n\n• Large Language Models (LLMs)\n• Vector Databases\n• LangChain\n• Prompt Engineering\n• Data Structures Optimization\n• Python Programming\n\n**Prof"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\nCandidate 1:\n- Match level: MEDIUM\n- Matched skills:\n  - Large Language Models for text generation\n  - Python programming language\n- Missing skills:\n  - Prompt Engineering techniques\n  - LangChain framework\n- Explanation: The candidate has some relevant experience and skills, but lacks specific knowledge of prompt engineering and LangChain.\n- Rank agreement: DISAGREE (current rank is too high)\n\nCandidate 2:\n- Match level: HIGH\n- Matched skills:\n  - Large Language Models (LLMs)\n  - Prompt Engineering techniques\n  - LangChain framework\n- Missing skills:\n  - None significant\n- Explanation: The candidate has a strong match with the job requirements, with relevant experience and skills in generative AI development.\n- Rank agreement: AGREE\n\nCandidate 3:\n- Match level: HIGH\n- Matched skills:\n  - Large Language Models (LLMs)\n  - Prompt Engineering principles and practices\n  - LangChain framework\n  - Vector Databases\n- Missing skills:\n  - None significant\n- Explanation: The candidate has a strong match with the job requirements, with relevant experience and skills in generative AI development.\n- Rank agreement: AGREE\n\nCandidate 4:\n- Match level: MEDIUM\n- Matched skills:\n  - Programming languages (Python)\n  - Large Language Models (LLMs)\n  - Prompt Engineering techniques\n- Missing skills:\n  - LangChain framework\n  - Vector Databases\n- Explanation: The candidate has some relevant experience and skills, but lacks specific knowledge of LangChain and vector databases.\n- Rank agreement: DISAGREE (current rank is too high)\n\nCandidate 5:\n- Match level: MEDIUM\n- Matched skills:\n  - Large Language Models (LLMs)\n  - Vector Databases\n  - LangChain framework\n- Missing skills:\n  - Prompt Engineering techniques\n  - Data Structures Optimization\n- Explanation: The candidate has some relevant experience and skills, but lacks specific knowledge of prompt engineering and data structures optimization.\n- Rank agreement: DISAGREE (current rank is too high)"
+  },
+  {
+    "jd_index": 4,
+    "jd_id": "JD_CV_1",
+    "title": "Computer Vision Engineer (Junior)",
+    "domain": "Computer Vision",
+    "level": "junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_73",
+        "jd_id_for_resume": "JD_EXTRA_009",
+        "label": "positive",
+        "score": 0.843119204044342,
+        "snippet": "Here is a synthetic resume for a Junior Computer Vision Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented computer vision engineer with 1.5 years of experience in developing and deploying computer vision algorithms using Python, PyTorch, and OpenCV. Proficient in designing and implementing CNNs for image classification tasks.\n\n**Skills:**\n\n• Python programming language\n• PyTorch and deep learning frameworks\n• Convolutional neural networks (CNNs)\n• Image classification concepts\n• OpenC"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_282",
+        "jd_id_for_resume": "JD_EXTRA_050",
+        "label": "positive",
+        "score": 0.8409795761108398,
+        "snippet": "Here is a synthetic resume for a Mid-level Computer Vision Engineer:\n\n**Summary:**\nHighly motivated computer vision engineer with 5+ years of experience designing and developing high-quality computer vision models using PyTorch and CNNs. Proficient in Python, OpenCV, and skilled in image classification and object detection techniques.\n\n**Skills:**\n\n* Python programming language\n* PyTorch deep learning framework\n* Convolutional Neural Networks (CNNs)\n* Image Classification\n* Object Detection\n* Op"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_80",
+        "jd_id_for_resume": "JD_EXTRA_011",
+        "label": "positive",
+        "score": 0.8372718095779419,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of experience in designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV. Proven track record of delivering high-quality projects on time and within budget.\n\n**Skills:**\n\n• Python\n• PyTorch\n• Convolutional Neural Networks (CNNs)\n• Image Classification\n• OpenCV\n• Transfer Learning\n• Fine-tuning pre-trained models\n• Reinfor"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_70",
+        "jd_id_for_resume": "JD_EXTRA_009",
+        "label": "positive",
+        "score": 0.8341567516326904,
+        "snippet": "Here is a synthetic resume for a Junior Computer Vision Engineer:\n\n**Summary:**\nHighly motivated junior computer vision engineer with 1.5 years of experience developing and deploying computer vision models using PyTorch and OpenCV. Proficient in Python programming language and familiar with CNNs, image classification concepts.\n\n**Skills:**\n\n• Python programming language\n• PyTorch for deep learning frameworks\n• Convolutional Neural Networks (CNNs) and image classification concepts\n• OpenCV for im"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_280",
+        "jd_id_for_resume": "JD_EXTRA_050",
+        "label": "partial",
+        "score": 0.8309794664382935,
+        "snippet": "Here's a synthetic resume for a Mid-level Computer Vision Engineer:\n\n**Summary**\nHighly motivated computer vision engineer with 5+ years of experience in developing and implementing machine learning models. Proficient in Python, PyTorch, and OpenCV, with a strong understanding of CNNs and image classification techniques.\n\n**Skills**\n\n• Python programming language\n• PyTorch library\n• OpenCV library\n• TensorFlow (familiarity)\n• Image processing and manipulation\n• Data analysis and visualization\n• "
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • PyTorch and deep learning frameworks\n  • Convolutional neural networks (CNNs)\n  • Image classification concepts\n- Missing skills:\n  • OpenCV library\n  • Object detection techniques\n- Explanation: The candidate has strong programming skills in Python, experience with PyTorch, and understanding of CNNs. However, they lack hands-on experience with OpenCV and object detection.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • PyTorch deep learning framework\n  • Convolutional Neural Networks (CNNs)\n  • Image Classification\n  • Object Detection\n- Missing skills:\n  • OpenCV library\n  • Reinforcement learning or transfer learning experience\n- Explanation: The candidate has a strong background in computer vision, but lacks hands-on experience with OpenCV and reinforcement learning. They also lack specific experience with image classification and object detection.\n- Rank agreement: DISAGREE (should be ranked higher due to their extensive experience)\n\n**Candidate 3**\n- Match level: LOW\n- Matched skills:\n  • Python\n  • PyTorch\n  • Convolutional Neural Networks (CNNs)\n• Image Classification\n• OpenCV\n- Missing skills:\n  • Fine-tuning pre-trained models\n  • Reinforcement learning or transfer learning experience\n- Explanation: The candidate has a strong background in computer vision, but lacks specific experience with fine-tuning pre-trained models and reinforcement learning.\n- Rank agreement: DISAGREE (should be ranked lower due to their lack of recent experience)\n\n**Candidate 4**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • PyTorch for deep learning frameworks\n  • Convolutional Neural Networks (CNNs) and image classification concepts\n  • OpenCV for image processing\n- Missing skills:\n  • Object detection techniques\n  • Experience with larger-scale projects or systems integration\n- Explanation: The candidate has strong programming skills in Python, experience with PyTorch, and understanding of CNNs. However, they lack hands-on experience with object detection and system integration.\n- Rank agreement: AGREE\n\n**Candidate 5**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • PyTorch library\n  • OpenCV library\n• TensorFlow (familiarity)\n• Image processing and manipulation\n• Data analysis and visualization\n- Missing skills:\n  • Convolutional Neural Networks (CNNs) and image classification concepts\n  • Experience with deep learning frameworks like PyTorch or TensorFlow\n- Explanation: The candidate has a strong background in machine learning, but lacks specific experience with CNNs and deep learning frameworks.\n- Rank"
+  },
+  {
+    "jd_index": 5,
+    "jd_id": "JD_EXTRA_000",
+    "title": "Junior Machine Learning Engineer",
+    "domain": "Machine Learning Engineer",
+    "level": "Junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_38",
+        "jd_id_for_resume": "JD_EXTRA_002",
+        "label": "positive",
+        "score": 0.8283058404922485,
+        "snippet": "Here is a synthetic resume for a Senior Machine Learning Engineer:\n\n**Summary:**\nHighly experienced machine learning engineer with 7+ years of expertise in designing, developing, and deploying predictive models using Python-based frameworks. Proven track record of driving business results through data-driven insights.\n\n**Skills:**\n\n* Python programming language\n* Scikit-learn and PyTorch for machine learning\n* Regression, classification, and other machine learning concepts\n* Deep learning with T"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_234",
+        "jd_id_for_resume": "JD_EXTRA_041",
+        "label": "positive",
+        "score": 0.8137093782424927,
+        "snippet": "Here is a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nHighly motivated and experienced Machine Learning Engineer with 4+ years of experience in designing, developing, and implementing machine learning models using Python, Scikit-learn, and PyTorch. Proven track record of improving model performance through experimentation and analysis.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn library for machine learning\n• PyTorch library for deep learning\n• Regres"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_33",
+        "jd_id_for_resume": "JD_EXTRA_001",
+        "label": "positive",
+        "score": 0.8119426965713501,
+        "snippet": "Here is a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nHighly motivated machine learning engineer with 5 years of experience in developing predictive models and integrating them into scalable applications. Proficient in Python, Scikit-learn, and PyTorch, with a strong background in regression and classification techniques.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn and PyTorch for machine learning model development\n• Regression and classification tech"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_768",
+        "jd_id_for_resume": "JD_EXTRA_042",
+        "label": "partial",
+        "score": 0.8115819692611694,
+        "snippet": "Here is a rewritten synthetic resume for the same Senior Machine Learning Engineer candidate:\n\n**Summary**\nResults-driven machine learning expert with 7 years of experience in developing and deploying scalable AI solutions. Proficient in Python, with expertise in Scikit-learn and TensorFlow. Proven ability to integrate ML models into software systems and drive business outcomes.\n\n**Technical Expertise**\n\n• Python programming language\n• Advanced knowledge of Scikit-learn library for data preproce"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_765",
+        "jd_id_for_resume": "JD_EXTRA_042",
+        "label": "partial",
+        "score": 0.8085448145866394,
+        "snippet": "Here is a rewritten synthetic resume for a Senior Machine Learning Engineer candidate:\n\n**Summary**\nResults-driven machine learning expert with 7+ years of experience driving business value through data-driven solutions. Proficient in Python and leveraging popular libraries such as TensorFlow.\n\n**Technical Expertise**\n\n• Programming expertise in Python\n• Familiarity with TensorFlow library for deep learning\n• Strong analytical skills for model development and evaluation\n• Experience with regress"
+      }
+    ],
+    "llm_explanation": "Here is the analysis for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Scikit-learn and PyTorch for machine learning model development\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate has a strong background in machine learning, with experience in designing, developing, and deploying predictive models using Python-based frameworks. Their summary highlights their expertise in driving business results through data-driven insights.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Scikit-learn library for machine learning\n  • PyTorch library for deep learning\n- Missing skills:\n  • Regression and classification techniques (mentioned in the JD, but not explicitly stated on the resume)\n- Explanation: This candidate has experience in designing, developing, and implementing machine learning models using Python, Scikit-learn, and PyTorch. However, their summary does not explicitly highlight their expertise in driving business results through data-driven insights.\n- Rank agreement: DISAGREE\n\n**Candidate 3**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Scikit-learn and PyTorch for machine learning model development\n  • Regression and classification techniques\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate has experience in developing predictive models and integrating them into scalable applications. Their summary highlights their proficiency in Python, Scikit-learn, and PyTorch.\n- Rank agreement: DISAGREE\n\n**Candidate 4**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Advanced knowledge of Scikit-learn library for data preprocessing\n• TensorFlow (mentioned as a nice-to-have skill in the JD)\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate has experience in developing and deploying scalable AI solutions. Their summary highlights their expertise in driving business value through data-driven solutions.\n- Rank agreement: AGREE\n\n**Candidate 5**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Familiarity with TensorFlow library for deep learning\n• Strong analytical skills for model development and evaluation\n- Missing skills:\n  • Scikit-learn (mentioned as a required skill in the JD)\n• Experience with regression and classification techniques\n- Explanation: This candidate has experience driving business value through data-driven solutions. However, their summary does not explicitly highlight their expertise in machine learning or Python.\n- Rank agreement: DISAGREE"
+  },
+  {
+    "jd_index": 6,
+    "jd_id": "JD_EXTRA_001",
+    "title": "Mid-level Machine Learning Engineer",
+    "domain": "Machine Learning Engineer",
+    "level": "Mid-level",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_234",
+        "jd_id_for_resume": "JD_EXTRA_041",
+        "label": "positive",
+        "score": 0.8255812525749207,
+        "snippet": "Here is a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nHighly motivated and experienced Machine Learning Engineer with 4+ years of experience in designing, developing, and implementing machine learning models using Python, Scikit-learn, and PyTorch. Proven track record of improving model performance through experimentation and analysis.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn library for machine learning\n• PyTorch library for deep learning\n• Regres"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_33",
+        "jd_id_for_resume": "JD_EXTRA_001",
+        "label": "positive",
+        "score": 0.8234701752662659,
+        "snippet": "Here is a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nHighly motivated machine learning engineer with 5 years of experience in developing predictive models and integrating them into scalable applications. Proficient in Python, Scikit-learn, and PyTorch, with a strong background in regression and classification techniques.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn and PyTorch for machine learning model development\n• Regression and classification tech"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_622",
+        "jd_id_for_resume": "JD_EXTRA_001",
+        "label": "positive",
+        "score": 0.8102052211761475,
+        "snippet": "Here is a new synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary:**\nResults-driven machine learning expert with 5 years of experience in crafting scalable predictive models. Proficient in Python, TensorFlow, and Keras, with expertise in regression and classification techniques.\n\n**Skills:**\n\n• Python programming language\n• TensorFlow and Keras for machine learning model development\n• Regression and classification techniques (linear regression, logistic regression, decision tr"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_31",
+        "jd_id_for_resume": "JD_EXTRA_001",
+        "label": "partial",
+        "score": 0.8067293763160706,
+        "snippet": "Here's a synthetic resume for a Mid-level Machine Learning Engineer:\n\n**Summary**\nHighly motivated machine learning engineer with 5 years of experience in developing predictive models and integrating them into larger applications. Proficient in Python, with expertise in regression and classification techniques.\n\n**Skills**\n\n• Python programming language\n• Scikit-learn library\n• Regression and classification techniques (linear regression, logistic regression)\n• Data analysis and visualization too"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_35",
+        "jd_id_for_resume": "JD_EXTRA_002",
+        "label": "positive",
+        "score": 0.7915752530097961,
+        "snippet": "Here is a synthetic resume for a Senior Machine Learning Engineer:\n\n**Summary:**\nHighly experienced machine learning engineer with 7+ years of expertise in designing, developing, and deploying predictive models using Python-based frameworks. Proven track record of successfully integrating machine learning solutions into large-scale software systems.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn and PyTorch for machine learning\n• Regression, classification, and other machine learning"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Scikit-learn library for machine learning\n- Missing skills:\n  • PyTorch library for deep learning (nice-to-have skill)\n  • Experience with cloud-based machine learning platforms (nice-to-have skill)\n- Explanation: The candidate has a strong background in machine learning, with experience in designing and developing models using Python and popular libraries. They also have a good understanding of regression and classification techniques.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Scikit-learn and PyTorch for machine learning model development\n  • Regression and classification techniques (linear regression, logistic regression)\n- Missing skills:\n  • Experience with deep learning frameworks (nice-to-have skill)\n  • Knowledge of distributed computing systems and scalable data processing (nice-to-have skill)\n- Explanation: The candidate has a strong background in machine learning, with experience in developing predictive models and integrating them into larger applications. They also have a good understanding of regression and classification techniques.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • TensorFlow and Keras for machine learning model development\n  • Regression and classification techniques (linear regression, logistic regression)\n- Missing skills:\n  • Scikit-learn library for machine learning\n  • Understanding of DevOps principles and experience with containerization (nice-to-have skill)\n- Explanation: The candidate has some relevant experience in machine learning, but their background is more focused on deep learning frameworks. They also lack experience with popular machine learning libraries like Scikit-learn.\n- Rank agreement: DISAGREE\n\n**Candidate 4**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Scikit-learn library for machine learning\n  • Regression and classification techniques (linear regression, logistic regression)\n- Missing skills:\n  • PyTorch library for deep learning\n  • Experience with cloud-based machine learning platforms (nice-to-have skill)\n- Explanation: The candidate has some relevant experience in machine learning, but their background is more focused on Python-based development. They also lack experience with popular deep learning frameworks like TensorFlow or Keras.\n- Rank agreement: DISAGREE\n\n**Candidate 5**\n- Match level: LOW\n- Matched skills:\n  • Python programming language\n  • Scikit-learn and PyTorch for machine learning\n- Missing skills:\n  • Understanding of regression and classification techniques (required skill)\n  • Experience with software development and integration (required skill)\n- Explanation: The candidate has some relevant experience in machine learning, but their background is more focused on senior-level engineering roles. They lack the specific skills required for this mid-level"
+  },
+  {
+    "jd_index": 7,
+    "jd_id": "JD_EXTRA_002",
+    "title": "Senior Machine Learning Engineer",
+    "domain": "Machine Learning Engineer",
+    "level": "Senior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_35",
+        "jd_id_for_resume": "JD_EXTRA_002",
+        "label": "positive",
+        "score": 0.84461510181427,
+        "snippet": "Here is a synthetic resume for a Senior Machine Learning Engineer:\n\n**Summary:**\nHighly experienced machine learning engineer with 7+ years of expertise in designing, developing, and deploying predictive models using Python-based frameworks. Proven track record of successfully integrating machine learning solutions into large-scale software systems.\n\n**Skills:**\n\n• Python programming language\n• Scikit-learn and PyTorch for machine learning\n• Regression, classification, and other machine learning"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_240",
+        "jd_id_for_resume": "JD_EXTRA_042",
+        "label": "partial",
+        "score": 0.8278653025627136,
+        "snippet": "Here's a synthetic resume for a Senior Machine Learning Engineer candidate:\n\n**Summary**\nHighly motivated and experienced machine learning engineer with 7+ years of experience in designing, developing, and deploying large-scale machine learning models. Proficient in Python and familiar with popular libraries such as Scikit-learn.\n\n**Skills**\n\n• Python programming language\n• Familiarity with Scikit-learn library\n• Experience with regression analysis\n• Strong analytical and problem-solving skills\n"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_38",
+        "jd_id_for_resume": "JD_EXTRA_002",
+        "label": "positive",
+        "score": 0.82750403881073,
+        "snippet": "Here is a synthetic resume for a Senior Machine Learning Engineer:\n\n**Summary:**\nHighly experienced machine learning engineer with 7+ years of expertise in designing, developing, and deploying predictive models using Python-based frameworks. Proven track record of driving business results through data-driven insights.\n\n**Skills:**\n\n* Python programming language\n* Scikit-learn and PyTorch for machine learning\n* Regression, classification, and other machine learning concepts\n* Deep learning with T"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_243",
+        "jd_id_for_resume": "JD_EXTRA_042",
+        "label": "partial",
+        "score": 0.8268040418624878,
+        "snippet": "Here's a synthetic resume for a Senior Machine Learning Engineer candidate:\n\n**Summary**\nHighly motivated and experienced machine learning engineer with 7 years of experience in designing, developing, and deploying large-scale machine learning models. Proficient in Python and familiar with Scikit-learn. Proven track record of successfully integrating machine learning models into software systems.\n\n**Skills**\n\n• Python programming language\n• Familiarity with Scikit-learn library\n• Experience with"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_765",
+        "jd_id_for_resume": "JD_EXTRA_042",
+        "label": "partial",
+        "score": 0.815085768699646,
+        "snippet": "Here is a rewritten synthetic resume for a Senior Machine Learning Engineer candidate:\n\n**Summary**\nResults-driven machine learning expert with 7+ years of experience driving business value through data-driven solutions. Proficient in Python and leveraging popular libraries such as TensorFlow.\n\n**Technical Expertise**\n\n• Programming expertise in Python\n• Familiarity with TensorFlow library for deep learning\n• Strong analytical skills for model development and evaluation\n• Experience with regress"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Scikit-learn and PyTorch for machine learning\n  • Regression, classification, and other machine learning concepts\n- Missing skills:\n  • Experience with deep learning frameworks such as TensorFlow or Keras\n  • Familiarity with cloud-based platforms such as AWS or GCP for data processing and model deployment\n- Explanation: This candidate has a strong background in machine learning and Python programming, which aligns well with the job requirements. They also have experience integrating machine learning models into software systems.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Familiarity with Scikit-learn library\n  • Experience with regression analysis\n- Missing skills:\n  • In-depth knowledge of machine learning concepts (e.g., classification, regression)\n  • Ability to design, implement, and evaluate machine learning models\n- Explanation: This candidate has some relevant experience in machine learning and Python programming, but lacks depth in specific machine learning concepts. They also don't have direct experience with model development and evaluation.\n- Rank agreement: DISAGREE\n\n**Candidate 3**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Scikit-learn and PyTorch for machine learning\n  • Regression, classification, and other machine learning concepts\n  • Deep learning with TensorFlow\n- Missing skills:\n  • Experience with big data technologies such as Hadoop, Spark, or NoSQL databases\n- Explanation: This candidate has a strong background in machine learning and Python programming, which aligns well with the job requirements. They also have experience with deep learning frameworks.\n- Rank agreement: AGREE\n\n**Candidate 4**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Familiarity with Scikit-learn library\n  • Experience with regression analysis\n  • Proven track record of successfully integrating machine learning models into software systems\n- Missing skills:\n  • In-depth knowledge of machine learning concepts (e.g., classification, regression)\n  • Ability to design, implement, and evaluate machine learning models\n- Explanation: This candidate has some relevant experience in machine learning and Python programming, but lacks depth in specific machine learning concepts. They also don't have direct experience with model development and evaluation.\n- Rank agreement: DISAGREE\n\n**Candidate 5**\n- Match level: LOW\n- Matched skills:\n  • Programming expertise in Python\n  • Familiarity with TensorFlow library for deep learning\n  • Strong analytical skills for model development and evaluation\n- Missing skills:\n  • Experience with Scikit-learn and PyTorch for machine learning\n  • In-depth knowledge of regression, classification, and other machine"
+  },
+  {
+    "jd_index": 8,
+    "jd_id": "JD_EXTRA_003",
+    "title": "Junior Data Scientist",
+    "domain": "Data Scientist",
+    "level": "Junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_2",
+        "jd_id_for_resume": "JD_ML_1",
+        "label": "partial",
+        "score": 0.8152279257774353,
+        "snippet": "Here's a synthetic resume for a candidate who is a partial match for the Junior Machine Learning Engineer role:\n\n**Summary:**\nHighly motivated and detail-oriented data analyst with experience working with large datasets. Proficient in Python programming language and familiar with data visualization tools. Seeking to leverage my analytical skills to join a dynamic team of machine learning engineers.\n\n**Skills:**\n\n* Programming languages: Python, R\n* Data analysis and manipulation: Pandas, NumPy\n*"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_247",
+        "jd_id_for_resume": "JD_EXTRA_043",
+        "label": "positive",
+        "score": 0.8128212690353394,
+        "snippet": "Here is a synthetic resume for a Junior Data Scientist:\n\n**Summary**\nHighly motivated and detail-oriented data enthusiast with 1 year of experience in data science. Proficient in Python, SQL, and statistics, with a strong passion for data visualization and A/B testing.\n\n**Skills**\n\n* Python programming language\n* SQL and database management\n* Statistical analysis and A/B testing\n* Data visualization (Tableau)\n* Familiarity with machine learning algorithms (scikit-learn)\n* Cloud-based data platfo"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_40",
+        "jd_id_for_resume": "JD_EXTRA_003",
+        "label": "positive",
+        "score": 0.8104305267333984,
+        "snippet": "Here is a synthetic resume for a Junior Data Scientist candidate:\n\n**Summary**\nHighly motivated and detail-oriented data analyst with 1.5 years of experience in data analysis, visualization, and A/B testing. Proficient in Python, SQL, and statistics, with a strong foundation in machine learning principles.\n\n**Skills**\n\n• Python programming language (NumPy, Pandas, scikit-learn)\n• SQL databases and querying large datasets\n• Data visualization tools (Tableau, Power BI)\n• A/B testing principles and"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_6",
+        "jd_id_for_resume": "JD_DS_1",
+        "label": "positive",
+        "score": 0.8069150447845459,
+        "snippet": "Here is a synthetic resume for a Junior Data Scientist candidate:\n\n**Summary:**\nHighly motivated and detail-oriented data analyst with a strong foundation in Python programming, SQL, and statistics. Proficient in designing and implementing data-driven solutions to drive business decisions. Proven ability to analyze complex datasets, develop A/B testing frameworks, and create informative data visualizations.\n\n**Skills:**\n\n* Programming languages: Python (2+ years of experience), SQL\n* Data analys"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_179",
+        "jd_id_for_resume": "JD_EXTRA_030",
+        "label": "partial",
+        "score": 0.8067797422409058,
+        "snippet": "Here's a synthetic resume for a Junior Data Engineer (ML-focused) candidate:\n\n**Summary**\nHighly motivated and detail-oriented data enthusiast with 1 year of experience in data analysis. Proficient in Python, SQL, and data visualization tools. Strong analytical skills and ability to learn new technologies quickly.\n\n**Skills**\n\n• Python programming language\n• SQL and database concepts\n• Data visualization tools (e.g., Tableau, Power BI)\n• Familiarity with ETL processes\n• Basic understanding of ma"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: MEDIUM\n- Matched skills:\n  - Proficient in Python programming language\n  - Familiar with data visualization tools\n- Missing skills:\n  - Experience working with SQL databases and querying large datasets\n  - Knowledge of machine learning algorithms and experience with implementations in Python\n- Explanation: The candidate has some relevant skills, but lacks experience with SQL databases and machine learning algorithms.\n- Rank agreement: DISAGREE (the current rank is too high)\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  - Proficient in Python programming language\n  - Familiar with SQL and database management\n  - Experience working with data visualization tools (Tableau)\n  - Knowledge of machine learning algorithms (scikit-learn) and experience with implementations in Python\n- Missing skills:\n  None\n- Explanation: The candidate has a strong match to the job requirements, with relevant skills in programming languages, SQL, and machine learning.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: HIGH\n- Matched skills:\n  - Proficient in Python programming language (NumPy, Pandas, scikit-learn)\n  - Experience working with SQL databases and querying large datasets\n  - Familiarity with data visualization tools (Tableau, Power BI) and A/B testing principles\n- Missing skills:\n  None\n- Explanation: The candidate has a strong match to the job requirements, with relevant skills in programming languages, SQL, and data visualization.\n- Rank agreement: AGREE\n\n**Candidate 4**\n- Match level: HIGH\n- Matched skills:\n  - Proficient in Python programming language (2+ years of experience)\n  - Experience working with SQL databases and designing data-driven solutions\n  - Familiarity with A/B testing principles and creating informative data visualizations\n- Missing skills:\n  None\n- Explanation: The candidate has a strong match to the job requirements, with relevant skills in programming languages, SQL, and data visualization.\n- Rank agreement: AGREE\n\n**Candidate 5**\n- Match level: MEDIUM\n- Matched skills:\n  - Proficient in Python programming language\n  - Familiarity with SQL and database concepts\n  - Data visualization tools (e.g., Tableau, Power BI)\n- Missing skills:\n  - Experience working with large datasets and A/B testing principles\n  - Knowledge of machine learning algorithms and experience with implementations in Python\n- Explanation: The candidate has some relevant skills, but lacks experience with large datasets, A/B testing, and machine learning.\n- Rank agreement: DISAGREE (the current rank is too high)"
+  },
+  {
+    "jd_index": 9,
+    "jd_id": "JD_EXTRA_004",
+    "title": "Mid-level Data Scientist",
+    "domain": "Data Scientist",
+    "level": "Mid-level",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_249",
+        "jd_id_for_resume": "JD_EXTRA_044",
+        "label": "positive",
+        "score": 0.8421255350112915,
+        "snippet": "Here is a synthetic resume for a Mid-level Data Scientist:\n\n**Summary**\nHighly motivated and detail-oriented data scientist with 5+ years of experience driving business growth through data-informed decision making. Proficient in Python, SQL, and statistics, with expertise in A/B testing and data visualization.\n\n**Skills**\n\n• Python programming language (Pandas, NumPy, Scikit-learn)\n• SQL and database design\n• Statistics and data modeling techniques\n• A/B testing and experimentation methodologies"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_757",
+        "jd_id_for_resume": "JD_EXTRA_004",
+        "label": "positive",
+        "score": 0.8368984460830688,
+        "snippet": "Here is a rewritten synthetic resume for a Mid-level Data Scientist:\n\n**Summary:**\nInnovative data scientist with 5+ years of experience driving business success through data-informed strategies. Proficient in Python, SQL, and statistical modeling, with expertise in experimentation design and visualization storytelling.\n\n**Skills:**\n\n• Python programming language\n• Pandas, NumPy, Matplotlib libraries for data manipulation and analysis\n• SQL and complex query writing for database querying\n• Power"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_48",
+        "jd_id_for_resume": "JD_EXTRA_004",
+        "label": "positive",
+        "score": 0.821304440498352,
+        "snippet": "Here is a synthetic resume for a Mid-level Data Scientist:\n\n**Summary:**\nResults-driven data scientist with 5+ years of experience driving business growth through data-driven solutions. Proficient in Python, SQL, and statistics, with expertise in A/B testing and data visualization.\n\n**Skills:**\n\n• Python programming language\n• NumPy, Pandas, scikit-learn libraries\n• SQL and complex query writing\n• Tableau, Power BI, D3.js for data visualization\n• A/B testing and experimentation methodologies\n• S"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_49",
+        "jd_id_for_resume": "JD_EXTRA_004",
+        "label": "partial",
+        "score": 0.8130238056182861,
+        "snippet": "Here is a synthetic resume for a Mid-level Data Scientist:\n\n**Summary:**\nHighly motivated and detail-oriented data professional with 3+ years of experience in data analysis and visualization. Proven track record of developing insights-driven solutions that drive business growth.\n\n**Skills:**\n\n• Python programming language\n• SQL querying and database management\n• Statistics and data modeling\n• Data visualization using Tableau\n• A/B testing and experimentation methodologies\n\n**Experience:**\n\n**Dat"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_252",
+        "jd_id_for_resume": "JD_EXTRA_044",
+        "label": "positive",
+        "score": 0.8107043504714966,
+        "snippet": "Here is a synthetic resume for a Mid-level Data Scientist:\n\n**Summary**\nHighly motivated data scientist with 5+ years of experience driving business growth through data-informed decision making. Proficient in Python, SQL, and statistics, with expertise in A/B testing and data visualization.\n\n**Skills**\n\n• Python programming language (Pandas, NumPy, Scikit-learn)\n• SQL and database design\n• Statistics and data modeling techniques\n• A/B testing and experimentation methodologies\n• Data visualizatio"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language (Pandas, NumPy, Scikit-learn)\n  • SQL and database design\n  • Statistics and data modeling techniques\n  • A/B testing and experimentation methodologies\n- Missing skills:\n  • Data visualization tools such as Tableau, Power BI, or D3.js\n  • Familiarity with machine learning frameworks (TensorFlow, PyTorch, or Keras)\n- Explanation: This candidate's resume highlights their experience in data science, statistics, and Python programming. They also mention A/B testing and experimentation methodologies, which aligns well with the job requirements.\n- Rank agreement: AGREE"
+  },
+  {
+    "jd_index": 10,
+    "jd_id": "JD_EXTRA_005",
+    "title": "Senior Data Scientist",
+    "domain": "Data Scientist",
+    "level": "Senior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_179",
+        "jd_id_for_resume": "JD_EXTRA_030",
+        "label": "partial",
+        "score": 0.8087589740753174,
+        "snippet": "Here's a synthetic resume for a Junior Data Engineer (ML-focused) candidate:\n\n**Summary**\nHighly motivated and detail-oriented data enthusiast with 1 year of experience in data analysis. Proficient in Python, SQL, and data visualization tools. Strong analytical skills and ability to learn new technologies quickly.\n\n**Skills**\n\n• Python programming language\n• SQL and database concepts\n• Data visualization tools (e.g., Tableau, Power BI)\n• Familiarity with ETL processes\n• Basic understanding of ma"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_7",
+        "jd_id_for_resume": "JD_DS_1",
+        "label": "partial",
+        "score": 0.7775142192840576,
+        "snippet": "Here's a synthetic resume for a Junior Data Scientist candidate:\n\n**Summary:**\nHighly motivated data enthusiast with a strong foundation in Python programming and analytical skills. Proficient in extracting insights from large datasets using SQL. Experienced in data visualization tools and Agile development methodologies. Eager to apply my skills and knowledge to drive business decisions as a Junior Data Scientist.\n\n**Skills:**\n\n* Programming: Python (2+ years of experience)\n* Database Managemen"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_2",
+        "jd_id_for_resume": "JD_ML_1",
+        "label": "partial",
+        "score": 0.7774232625961304,
+        "snippet": "Here's a synthetic resume for a candidate who is a partial match for the Junior Machine Learning Engineer role:\n\n**Summary:**\nHighly motivated and detail-oriented data analyst with experience working with large datasets. Proficient in Python programming language and familiar with data visualization tools. Seeking to leverage my analytical skills to join a dynamic team of machine learning engineers.\n\n**Skills:**\n\n* Programming languages: Python, R\n* Data analysis and manipulation: Pandas, NumPy\n*"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_257",
+        "jd_id_for_resume": "JD_EXTRA_045",
+        "label": "positive",
+        "score": 0.772948682308197,
+        "snippet": "Here is a synthetic resume for a Senior Data Scientist:\n\n**Summary**\nHighly motivated Senior Data Scientist with 7+ years of experience delivering data-driven solutions and insights. Proven track record of driving business growth through predictive modeling, statistical analysis, and data visualization.\n\n**Skills**\n\n• Python programming language (NumPy, Pandas, scikit-learn)\n• SQL databases and querying languages\n• Statistical concepts and techniques (regression, hypothesis testing)\n• Data visua"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_44",
+        "jd_id_for_resume": "JD_EXTRA_003",
+        "label": "partial",
+        "score": 0.7688557505607605,
+        "snippet": "Here's a synthetic resume for a Junior Data Scientist candidate:\n\n**Summary**\nHighly analytical and detail-oriented data enthusiast with 1 year of experience in data analysis and visualization. Proficient in Python and SQL, with a strong foundation in statistics. Seeking to leverage my skills in a dynamic environment where I can grow and contribute.\n\n**Skills**\n\n• Python programming language\n• SQL databases and querying\n• Statistics and data analysis\n• Data visualization using Tableau\n• Familiar"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: LOW\n- Matched skills:\n  • Python programming language\n  • SQL and database concepts\n- Missing skills:\n  • Advanced data modeling experience\n  • A/B testing and experimentation expertise\n  • Data visualization tool proficiency (e.g., Tableau, Power BI)\n- Explanation: This candidate has some relevant skills, but lacks the senior-level experience and specific skills required for the Senior Data Scientist role.\n- Rank agreement: DISAGREE\n\n**Candidate 2**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • SQL databases and querying languages\n  • Data visualization tools (e.g., Tableau, Power BI)\n- Missing skills:\n  • Advanced data modeling experience\n  • A/B testing and experimentation expertise\n  • Strong understanding of statistics and mathematical modeling concepts\n- Explanation: This candidate has some relevant skills, but lacks the senior-level experience and specific skills required for the Senior Data Scientist role.\n- Rank agreement: DISAGREE\n\n**Candidate 3**\n- Match level: LOW\n- Matched skills:\n  • Python programming language\n  • Data analysis and manipulation (Pandas, NumPy)\n- Missing skills:\n  • Advanced data modeling experience\n  • A/B testing and experimentation expertise\n  • Strong understanding of statistics and mathematical modeling concepts\n- Explanation: This candidate has some relevant skills, but lacks the senior-level experience and specific skills required for the Senior Data Scientist role.\n- Rank agreement: DISAGREE\n\n**Candidate 4**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language (NumPy, Pandas, scikit-learn)\n  • SQL databases and querying languages\n  • Statistical concepts and techniques (regression, hypothesis testing)\n  • Data visualization tools (e.g., Tableau, Power BI)\n- Missing skills:\n  None\n- Explanation: This candidate has a strong match with the required skills and experience for the Senior Data Scientist role.\n- Rank agreement: AGREE\n\n**Candidate 5**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • SQL databases and querying languages\n  • Statistics and data analysis\n- Missing skills:\n  • Advanced data modeling experience\n  • A/B testing and experimentation expertise\n  • Strong understanding of statistics and mathematical modeling concepts\n- Explanation: This candidate has some relevant skills, but lacks the senior-level experience and specific skills required for the Senior Data Scientist role.\n- Rank agreement: DISAGREE"
+  },
+  {
+    "jd_index": 11,
+    "jd_id": "JD_EXTRA_006",
+    "title": "Junior NLP Engineer",
+    "domain": "NLP Engineer",
+    "level": "Junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_262",
+        "jd_id_for_resume": "JD_EXTRA_046",
+        "label": "positive",
+        "score": 0.8499299883842468,
+        "snippet": "Here is a synthetic resume for a Junior NLP Engineer:\n\n**Summary**\nHighly motivated and detail-oriented junior NLP engineer with 2+ years of experience in developing and deploying NLP models using Python and popular libraries such as Transformers. Proficient in text classification, embeddings, and LLMs, with a strong understanding of NLP concepts.\n\n**Skills**\n\n• Python programming language (3+ years)\n• Transformers\n• Large Language Models (LLMs)\n• Text Classification\n• Embeddings\n• Data Preproce"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_58",
+        "jd_id_for_resume": "JD_EXTRA_006",
+        "label": "positive",
+        "score": 0.8437945246696472,
+        "snippet": "Here is a synthetic resume for a Junior NLP Engineer:\n\n**Summary**\nHighly motivated and detail-oriented junior NLP engineer with 2+ years of experience in designing, developing, and deploying NLP models using Python and popular libraries such as Transformers and LLMs. Proficient in text classification concepts and eager to apply knowledge to improve project outcomes.\n\n**Skills**\n\n• Python (3+ years)\n• Transformers\n• LLMs\n• Text Classification\n• Embeddings\n• TensorFlow\n• AWS\n• Git\n• Data Structur"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_55",
+        "jd_id_for_resume": "JD_EXTRA_006",
+        "label": "positive",
+        "score": 0.8329261541366577,
+        "snippet": "Here is a synthetic resume for a Junior NLP Engineer:\n\n**Summary**\nHighly motivated and detail-oriented Junior NLP Engineer with 2+ years of experience in designing, developing, and deploying NLP models using Python and popular libraries such as Transformers and LLMs. Proficient in text classification concepts and able to implement them using Python.\n\n**Skills**\n\n• Python (3+ years)\n• Transformers\n• LLMs\n• Text Classification\n• Embeddings\n• TensorFlow\n• AWS\n• Git\n\n**Experience**\n**NLP Engineer, "
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_60",
+        "jd_id_for_resume": "JD_EXTRA_007",
+        "label": "positive",
+        "score": 0.828227698802948,
+        "snippet": "Here is a synthetic resume for a Mid-level NLP Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented NLP engineer with 5+ years of experience developing and deploying AI-powered applications. Proficient in Python, Transformers, and LLMs, with expertise in text classification and embeddings.\n\n**Skills:**\n\n• Python programming language\n• Transformers (BERT, RoBERTa)\n• LLMs (T5, Pegasus)\n• Text classification techniques\n• Embeddings (word2vec, GloVe)\n• Data analysis and visualization\n• Cloud"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_10",
+        "jd_id_for_resume": "JD_NLP_1",
+        "label": "positive",
+        "score": 0.8258596658706665,
+        "snippet": "Here is a synthetic resume for an entry-level NLP Engineer:\n\n**Summary:**\nAs a detail-oriented and motivated individual, I've developed a strong foundation in computer science and linguistics. With a passion for Natural Language Processing (NLP), I'm excited to apply my skills and knowledge to drive innovation in the field. Proficient in Python, Transformers, and LLMs, I'm confident in my ability to design, develop, and deploy NLP models.\n\n**Skills:**\n\n* Programming languages: Python (3+ years o"
+      }
+    ],
+    "llm_explanation": "Here is the analysis for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language (3+ years)\n  • Transformers\n  • Large Language Models (LLMs)\n  • Text Classification\n  • Embeddings\n- Missing skills:\n  - Data Preprocessing\n  - Familiarity with cloud-based platforms such as AWS or Google Cloud\n- Explanation: This candidate has a strong background in NLP and Python, which aligns well with the job requirements. They also have experience with Transformers and LLMs.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Python (3+ years)\n  • Transformers\n  • LLMs\n  • Text Classification\n  • Embeddings\n  • TensorFlow\n  • AWS\n  • Git\n- Missing skills:\n  - None mentioned\n- Explanation: This candidate has a broad range of relevant skills, including experience with popular NLP libraries and cloud-based platforms.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: MEDIUM\n- Matched skills:\n  • Python (3+ years)\n  • Transformers\n  • LLMs\n  • Text Classification\n  • Embeddings\n- Missing skills:\n  - TensorFlow\n  - Git\n  - Strong communication and collaboration skills\n- Explanation: This candidate has a good foundation in NLP and Python, but lacks some of the specific technical skills mentioned in the job description.\n- Rank agreement: DISAGREE\n\n**Candidate 4**\n- Match level: LOW\n- Matched skills:\n  • Python programming language\n  • Transformers (BERT, RoBERTa)\n  • LLMs (T5, Pegasus)\n  • Text classification techniques\n  • Embeddings (word2vec, GloVe)\n  • Data analysis and visualization\n• Cloud\n- Missing skills:\n  - Familiarity with computer science concepts, including data structures, algorithms, and software design patterns\n  - Ability to learn quickly and adapt to new technologies and methodologies\n- Explanation: This candidate has a strong background in NLP and AI, but lacks the specific technical skills mentioned in the job description.\n- Rank agreement: DISAGREE\n\n**Candidate 5**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language (3+ years)\n  • Transformers\n  • LLMs\n- Missing skills:\n  - Text classification concepts and ability to implement them using Python\n  - Familiarity with embeddings and their applications in NLP\n  - Strong problem-solving skills and attention to detail\n- Explanation: This candidate has a good foundation in NLP and Python, but lacks some of the specific technical skills mentioned in the job description.\n- Rank agreement: DISAGREE"
+  },
+  {
+    "jd_index": 12,
+    "jd_id": "JD_EXTRA_007",
+    "title": "Mid-level NLP Engineer",
+    "domain": "NLP Engineer",
+    "level": "Mid-level",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_63",
+        "jd_id_for_resume": "JD_EXTRA_007",
+        "label": "positive",
+        "score": 0.853410542011261,
+        "snippet": "Here is a synthetic resume for a Mid-level NLP Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented NLP engineer with 5+ years of experience in designing, developing, and deploying AI-powered applications. Proficient in Python, Transformers, and LLMs, with a strong background in text classification and embeddings.\n\n**Skills:**\n\n• Python programming language\n• Transformers (BERT, RoBERTa)\n• Large Language Models (T5, Pegasus)\n• Text Classification techniques\n• Embeddings (word2vec, GloVe)"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_60",
+        "jd_id_for_resume": "JD_EXTRA_007",
+        "label": "positive",
+        "score": 0.8398939371109009,
+        "snippet": "Here is a synthetic resume for a Mid-level NLP Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented NLP engineer with 5+ years of experience developing and deploying AI-powered applications. Proficient in Python, Transformers, and LLMs, with expertise in text classification and embeddings.\n\n**Skills:**\n\n• Python programming language\n• Transformers (BERT, RoBERTa)\n• LLMs (T5, Pegasus)\n• Text classification techniques\n• Embeddings (word2vec, GloVe)\n• Data analysis and visualization\n• Cloud"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_10",
+        "jd_id_for_resume": "JD_NLP_1",
+        "label": "positive",
+        "score": 0.8302434086799622,
+        "snippet": "Here is a synthetic resume for an entry-level NLP Engineer:\n\n**Summary:**\nAs a detail-oriented and motivated individual, I've developed a strong foundation in computer science and linguistics. With a passion for Natural Language Processing (NLP), I'm excited to apply my skills and knowledge to drive innovation in the field. Proficient in Python, Transformers, and LLMs, I'm confident in my ability to design, develop, and deploy NLP models.\n\n**Skills:**\n\n* Programming languages: Python (3+ years o"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_262",
+        "jd_id_for_resume": "JD_EXTRA_046",
+        "label": "positive",
+        "score": 0.8212466835975647,
+        "snippet": "Here is a synthetic resume for a Junior NLP Engineer:\n\n**Summary**\nHighly motivated and detail-oriented junior NLP engineer with 2+ years of experience in developing and deploying NLP models using Python and popular libraries such as Transformers. Proficient in text classification, embeddings, and LLMs, with a strong understanding of NLP concepts.\n\n**Skills**\n\n• Python programming language (3+ years)\n• Transformers\n• Large Language Models (LLMs)\n• Text Classification\n• Embeddings\n• Data Preproce"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_68",
+        "jd_id_for_resume": "JD_EXTRA_008",
+        "label": "positive",
+        "score": 0.8209307789802551,
+        "snippet": "Here is a synthetic resume for a Senior NLP Engineer:\n\n**Summary**\nHighly skilled Senior NLP Engineer with 7+ years of experience in designing, developing, and deploying large-scale NLP models. Proficient in Python, Transformers, and LLMs, with expertise in text classification, embeddings, and collaboration with cross-functional teams.\n\n**Skills**\n\n• Python programming language\n• Transformers (BERT, RoBERTa, XLNet)\n• Large Language Models (LLMs)\n• Text Classification (supervised/unsupervised lea"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Transformers (BERT, RoBERTa)\n  • Large Language Models (T5, Pegasus)\n  • Text Classification techniques\n  • Embeddings (word2vec, GloVe)\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate's resume matches the job description perfectly. They have experience in NLP engineering, proficiency in Python and popular libraries like Transformers and LLMs, and a strong background in text classification and embeddings.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Transformers (BERT, RoBERTa)\n  • Large Language Models (T5, Pegasus)\n  • Text Classification techniques\n  • Embeddings (word2vec, GloVe)\n  • Data analysis and visualization\n• Cloud\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate's resume matches the job description well, but lacks experience in deep learning frameworks like TensorFlow or PyTorch. They also don't mention familiarity with agile development methodologies and version control systems.\n- Rank agreement: DISAGREE (should be ranked higher due to strong match)\n\n**Candidate 3**\n- Match level: LOW\n- Matched skills:\n  • Python programming language\n  • Transformers\n  • Large Language Models (LLMs)\n• Text Classification techniques\n• Embeddings\n- Missing skills:\n  • Experience in NLP engineering or a related field\n  • Understanding of embedding techniques and their applications in NLP\n  • Strong analytical skills and experience working with large datasets\n- Explanation: This candidate's resume lacks relevant work experience in NLP engineering, and their skills are mostly entry-level. They also don't mention understanding of embedding techniques and their applications.\n- Rank agreement: DISAGREE (should be ranked lower due to lack of relevant experience)\n\n**Candidate 4**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Transformers\n• Large Language Models (LLMs)\n• Text Classification techniques\n• Embeddings\n• Data Preprocessing\n- Missing skills:\n  • Experience in NLP engineering or a related field\n  • Understanding of embedding techniques and their applications in NLP\n  • Strong analytical skills and experience working with large datasets\n- Explanation: This candidate's resume matches the job description well, but lacks relevant work experience in NLP engineering. They also don't mention understanding of embedding techniques and their applications.\n- Rank agreement: DISAGREE (should be ranked higher due to strong match)\n\n**Candidate 5**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Transformers (BERT, RoBERTa, XLNet)\n• Large Language Models (LLMs)\n• Text"
+  },
+  {
+    "jd_index": 13,
+    "jd_id": "JD_EXTRA_008",
+    "title": "Senior NLP Engineer",
+    "domain": "NLP Engineer",
+    "level": "Senior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_976",
+        "jd_id_for_resume": "JD_EXTRA_008",
+        "label": "partial",
+        "score": 0.8363932371139526,
+        "snippet": "Here is a new resume variant for the same Senior NLP Engineer candidate:\n\n**Profile**\nResults-driven NLP expert with a strong foundation in machine learning and natural language processing. Proficient in Python and skilled in leveraging cutting-edge libraries to drive business value.\n\n**Technical Expertise**\n\n• Python programming language\n• Experience with transformer-based architectures (e.g., BERT, RoBERTa)\n• Knowledge of text classification techniques and vector embeddings (e.g., Word2Vec, Gl"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_978",
+        "jd_id_for_resume": "JD_EXTRA_008",
+        "label": "positive",
+        "score": 0.8348873853683472,
+        "snippet": "Here is a rewritten synthetic resume for a Senior NLP Engineer:\n\n**Summary**\nExperienced Senior NLP Engineer with 7+ years of expertise in developing and deploying cutting-edge NLP models. Proficient in Python, Hugging Face's Transformers, and Large Language Models, with a strong focus on text classification, embeddings, and collaboration.\n\n**Skills**\n\n• Python programming language\n• Hugging Face's Transformers (BERT, RoBERTa, XLNet)\n• Large Language Models (LLMs) for text analysis\n• Text Classi"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_68",
+        "jd_id_for_resume": "JD_EXTRA_008",
+        "label": "positive",
+        "score": 0.8304029107093811,
+        "snippet": "Here is a synthetic resume for a Senior NLP Engineer:\n\n**Summary**\nHighly skilled Senior NLP Engineer with 7+ years of experience in designing, developing, and deploying large-scale NLP models. Proficient in Python, Transformers, and LLMs, with expertise in text classification, embeddings, and collaboration with cross-functional teams.\n\n**Skills**\n\n• Python programming language\n• Transformers (BERT, RoBERTa, XLNet)\n• Large Language Models (LLMs)\n• Text Classification (supervised/unsupervised lea"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_66",
+        "jd_id_for_resume": "JD_EXTRA_008",
+        "label": "partial",
+        "score": 0.8217889070510864,
+        "snippet": "Here's a synthetic resume for a Senior NLP Engineer candidate:\n\n**Summary**\nHighly motivated and experienced NLP Engineer with a strong background in natural language processing and machine learning. Proficient in Python and familiar with various NLP libraries. Proven ability to design, develop, and deploy large-scale NLP models.\n\n**Skills**\n\n• Python programming language\n• Familiarity with Transformers (e.g., BERT)\n• Experience with text classification techniques\n• Understanding of vector embed"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_63",
+        "jd_id_for_resume": "JD_EXTRA_007",
+        "label": "positive",
+        "score": 0.8179373741149902,
+        "snippet": "Here is a synthetic resume for a Mid-level NLP Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented NLP engineer with 5+ years of experience in designing, developing, and deploying AI-powered applications. Proficient in Python, Transformers, and LLMs, with a strong background in text classification and embeddings.\n\n**Skills:**\n\n• Python programming language\n• Transformers (BERT, RoBERTa)\n• Large Language Models (T5, Pegasus)\n• Text Classification techniques\n• Embeddings (word2vec, GloVe)"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Experience with transformer-based architectures (e.g., BERT, RoBERTa)\n- Missing skills:\n  • Knowledge of text classification techniques and vector embeddings (e.g., Word2Vec, GloVe)\n  • Familiarity with cloud-based platforms (e.g., AWS, GCP) and containerization technologies (e.g., Docker)\n- Explanation: The candidate has a strong foundation in machine learning and NLP, but lacks experience with text classification techniques and vector embeddings. Additionally, they may require training on cloud-based platforms and containerization technologies.\n- Rank agreement: DISAGREE\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Hugging Face's Transformers (BERT, RoBERTa, XLNet)\n  • Large Language Models (LLMs) for text analysis\n- Missing skills:\n  None\n- Explanation: The candidate has a strong background in NLP and machine learning, with experience in developing and deploying cutting-edge NLP models. They also have expertise in text classification, embeddings, and collaboration.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • Transformers (BERT, RoBERTa, XLNet)\n  • Large Language Models (LLMs)\n  • Text Classification (supervised/unsupervised learning)\n- Missing skills:\n  None\n- Explanation: The candidate has a strong background in NLP and machine learning, with experience in designing, developing, and deploying large-scale NLP models. They also have expertise in text classification, embeddings, and collaboration.\n- Rank agreement: AGREE\n\n**Candidate 4**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Familiarity with Transformers (e.g., BERT)\n  • Experience with text classification techniques\n- Missing skills:\n  • Knowledge of vector embeddings (e.g., Word2Vec, GloVe)\n  • Ability to work independently and as part of a team\n- Explanation: The candidate has a strong background in NLP and machine learning, but lacks experience with vector embeddings. They also may require training on teamwork and collaboration.\n- Rank agreement: DISAGREE\n\n**Candidate 5**\n- Match level: LOW\n- Matched skills:\n  • Python programming language\n  • Transformers (BERT, RoBERTa)\n  • Large Language Models (T5, Pegasus)\n- Missing skills:\n  • Experience with text classification techniques and vector embeddings (e.g., Word2Vec, GloVe)\n  • Knowledge of computer science concepts, including algorithms, data structures, and software design patterns\n- Explanation: The candidate has a strong background in AI-powered applications, but lacks experience with"
+  },
+  {
+    "jd_index": 14,
+    "jd_id": "JD_EXTRA_009",
+    "title": "Junior Computer Vision Engineer",
+    "domain": "Computer Vision Engineer",
+    "level": "Junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_73",
+        "jd_id_for_resume": "JD_EXTRA_009",
+        "label": "positive",
+        "score": 0.8522889018058777,
+        "snippet": "Here is a synthetic resume for a Junior Computer Vision Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented computer vision engineer with 1.5 years of experience in developing and deploying computer vision algorithms using Python, PyTorch, and OpenCV. Proficient in designing and implementing CNNs for image classification tasks.\n\n**Skills:**\n\n• Python programming language\n• PyTorch and deep learning frameworks\n• Convolutional neural networks (CNNs)\n• Image classification concepts\n• OpenC"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_70",
+        "jd_id_for_resume": "JD_EXTRA_009",
+        "label": "positive",
+        "score": 0.850885272026062,
+        "snippet": "Here is a synthetic resume for a Junior Computer Vision Engineer:\n\n**Summary:**\nHighly motivated junior computer vision engineer with 1.5 years of experience developing and deploying computer vision models using PyTorch and OpenCV. Proficient in Python programming language and familiar with CNNs, image classification concepts.\n\n**Skills:**\n\n• Python programming language\n• PyTorch for deep learning frameworks\n• Convolutional Neural Networks (CNNs) and image classification concepts\n• OpenCV for im"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_933",
+        "jd_id_for_resume": "JD_EXTRA_010",
+        "label": "partial",
+        "score": 0.8487069606781006,
+        "snippet": "Here's a rewritten synthetic resume for a Mid-level Computer Vision Engineer:\n\n**Summary**\nResults-driven computer vision engineer with 3+ years of experience developing and deploying AI-powered image analysis solutions. Proficient in Python, familiar with PyTorch and OpenCV, and skilled in data visualization.\n\n**Skills**\n\n• Python programming language\n• Experience with PyTorch and OpenCV libraries for computer vision applications\n• Strong understanding of convolutional neural networks (CNNs) an"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_284",
+        "jd_id_for_resume": "JD_EXTRA_051",
+        "label": "positive",
+        "score": 0.8442574739456177,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of expertise in designing, developing, and deploying deep learning-based models using PyTorch. Proven track record of delivering high-quality solutions that drive business results.\n\n**Skills:**\n\n• Python\n• PyTorch\n• CNNs (Convolutional Neural Networks)\n• Image Classification\n• OpenCV\n• Machine Learning Fundamentals\n• Model Evaluation & Hyperparameter Tuning\n• "
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_80",
+        "jd_id_for_resume": "JD_EXTRA_011",
+        "label": "positive",
+        "score": 0.8435649871826172,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of experience in designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV. Proven track record of delivering high-quality projects on time and within budget.\n\n**Skills:**\n\n• Python\n• PyTorch\n• Convolutional Neural Networks (CNNs)\n• Image Classification\n• OpenCV\n• Transfer Learning\n• Fine-tuning pre-trained models\n• Reinfor"
+      }
+    ],
+    "llm_explanation": "Here is the analysis for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • PyTorch and deep learning frameworks\n  • Convolutional neural networks (CNNs)\n  • Image classification concepts\n• OpenCV for image processing and computer vision tasks\n- Missing skills:\n  • Familiarity with data preprocessing techniques and data augmentation strategies\n  • Understanding of cloud computing platforms (AWS, GCP, Azure) for deployment and scalability\n- Explanation: This candidate has a strong foundation in Python programming language, proficiency in PyTorch, and experience working with computer vision concepts. They are missing some nice-to-have skills, but overall, they have a good match.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Python programming language\n  • PyTorch for deep learning frameworks\n  • Convolutional Neural Networks (CNNs) and image classification concepts\n• OpenCV for image processing and computer vision tasks\n- Missing skills:\n  • Familiarity with data preprocessing techniques and data augmentation strategies\n  • Understanding of cloud computing platforms (AWS, GCP, Azure) for deployment and scalability\n- Explanation: This candidate has a strong foundation in Python programming language, proficiency in PyTorch, and experience working with computer vision concepts. They are missing some nice-to-have skills, but overall, they have a good match.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n• Experience with PyTorch and OpenCV libraries for computer vision applications\n• Strong understanding of convolutional neural networks (CNNs) and image classification concepts\n- Missing skills:\n  • Proficiency in designing and deploying computer vision algorithms using Python and PyTorch\n  • Understanding of cloud computing platforms (AWS, GCP, Azure) for deployment and scalability\n  • Familiarity with data preprocessing techniques and data augmentation strategies\n- Explanation: This candidate has some relevant experience and skills, but they are missing some key requirements from the job description.\n- Rank agreement: DISAGREE\n\n**Candidate 4**\n- Match level: LOW\n- Matched skills:\n  • Python\n• PyTorch\n• CNNs (Convolutional Neural Networks)\n• Image Classification\n• OpenCV\n• Machine Learning Fundamentals\n• Model Evaluation & Hyperparameter Tuning\n- Missing skills:\n  • Proficiency in designing and deploying computer vision algorithms using Python and PyTorch\n  • Understanding of cloud computing platforms (AWS, GCP, Azure) for deployment and scalability\n  • Familiarity with data preprocessing techniques and data augmentation strategies\n• Strong understanding of computer vision concepts and principles\n- Explanation: This candidate has a lot of experience in computer vision, but they are missing some key skills required by the"
+  },
+  {
+    "jd_index": 15,
+    "jd_id": "JD_EXTRA_010",
+    "title": "Mid-level Computer Vision Engineer",
+    "domain": "Computer Vision Engineer",
+    "level": "Mid-level",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_933",
+        "jd_id_for_resume": "JD_EXTRA_010",
+        "label": "partial",
+        "score": 0.8611865639686584,
+        "snippet": "Here's a rewritten synthetic resume for a Mid-level Computer Vision Engineer:\n\n**Summary**\nResults-driven computer vision engineer with 3+ years of experience developing and deploying AI-powered image analysis solutions. Proficient in Python, familiar with PyTorch and OpenCV, and skilled in data visualization.\n\n**Skills**\n\n• Python programming language\n• Experience with PyTorch and OpenCV libraries for computer vision applications\n• Strong understanding of convolutional neural networks (CNNs) an"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_284",
+        "jd_id_for_resume": "JD_EXTRA_051",
+        "label": "positive",
+        "score": 0.8536417484283447,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of expertise in designing, developing, and deploying deep learning-based models using PyTorch. Proven track record of delivering high-quality solutions that drive business results.\n\n**Skills:**\n\n• Python\n• PyTorch\n• CNNs (Convolutional Neural Networks)\n• Image Classification\n• OpenCV\n• Machine Learning Fundamentals\n• Model Evaluation & Hyperparameter Tuning\n• "
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_287",
+        "jd_id_for_resume": "JD_EXTRA_051",
+        "label": "positive",
+        "score": 0.8524212837219238,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of expertise in designing, developing, and deploying deep learning-based models using PyTorch. Proven track record of delivering high-quality solutions that drive business results.\n\n**Skills:**\n\n• Python\n• PyTorch\n• CNNs (Convolutional Neural Networks)\n• Image Classification\n• OpenCV\n• Machine Learning Fundamentals (Model Evaluation, Hyperparameter Tuning, Reg"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_83",
+        "jd_id_for_resume": "JD_EXTRA_011",
+        "label": "positive",
+        "score": 0.8517875671386719,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of experience designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV. Proven track record of delivering high-quality projects on time and within budget.\n\n**Skills:**\n\n• Python\n• PyTorch\n• Convolutional Neural Networks (CNNs)\n• Image Classification\n• Object Detection\n• OpenCV\n• Data Analysis\n• Algorithm Development\n• Soft"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_80",
+        "jd_id_for_resume": "JD_EXTRA_011",
+        "label": "positive",
+        "score": 0.8488585352897644,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of experience in designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV. Proven track record of delivering high-quality projects on time and within budget.\n\n**Skills:**\n\n• Python\n• PyTorch\n• Convolutional Neural Networks (CNNs)\n• Image Classification\n• OpenCV\n• Transfer Learning\n• Fine-tuning pre-trained models\n• Reinfor"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming language\n  • Experience with PyTorch and OpenCV libraries for computer vision applications\n- Missing skills:\n  • Strong understanding of convolutional neural networks (CNNs) and image classification techniques\n  • Ability to work independently and as part of a team\n- Explanation: The candidate has some relevant experience in computer vision, but lacks specific details about CNNs and image classification. They also don't mention working with cross-functional teams.\n- Rank agreement: DISAGREE (should be ranked lower due to missing skills)\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • CNNs (Convolutional Neural Networks)\n  • Image Classification\n  • OpenCV\n- Missing skills:\n  None\n- Explanation: The candidate has extensive experience in computer vision, with a strong understanding of CNNs and image classification. They also mention working with PyTorch and OpenCV.\n- Rank agreement: AGREE (should be ranked higher due to strong match)\n\n**Candidate 3**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • CNNs (Convolutional Neural Networks)\n  • Image Classification\n  • OpenCV\n- Missing skills:\n  None\n- Explanation: The candidate has extensive experience in computer vision, with a strong understanding of CNNs and image classification. They also mention working with PyTorch and OpenCV.\n- Rank agreement: AGREE (should be ranked higher due to strong match)\n\n**Candidate 4**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • Convolutional Neural Networks (CNNs)\n  • Image Classification\n  • Object Detection\n  • OpenCV\n- Missing skills:\n  None\n- Explanation: The candidate has extensive experience in computer vision, with a strong understanding of CNNs and image classification. They also mention working with PyTorch and OpenCV.\n- Rank agreement: AGREE (should be ranked higher due to strong match)\n\n**Candidate 5**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • Convolutional Neural Networks (CNNs)\n  • Image Classification\n  • OpenCV\n- Missing skills:\n  None\n- Explanation: The candidate has extensive experience in computer vision, with a strong understanding of CNNs and image classification. They also mention working with PyTorch and OpenCV.\n- Rank agreement: AGREE (should be ranked higher due to strong match)"
+  },
+  {
+    "jd_index": 16,
+    "jd_id": "JD_EXTRA_011",
+    "title": "Senior Computer Vision Engineer",
+    "domain": "Computer Vision Engineer",
+    "level": "Senior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_284",
+        "jd_id_for_resume": "JD_EXTRA_051",
+        "label": "positive",
+        "score": 0.8734196424484253,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of expertise in designing, developing, and deploying deep learning-based models using PyTorch. Proven track record of delivering high-quality solutions that drive business results.\n\n**Skills:**\n\n• Python\n• PyTorch\n• CNNs (Convolutional Neural Networks)\n• Image Classification\n• OpenCV\n• Machine Learning Fundamentals\n• Model Evaluation & Hyperparameter Tuning\n• "
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_287",
+        "jd_id_for_resume": "JD_EXTRA_051",
+        "label": "positive",
+        "score": 0.865512490272522,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of expertise in designing, developing, and deploying deep learning-based models using PyTorch. Proven track record of delivering high-quality solutions that drive business results.\n\n**Skills:**\n\n• Python\n• PyTorch\n• CNNs (Convolutional Neural Networks)\n• Image Classification\n• OpenCV\n• Machine Learning Fundamentals (Model Evaluation, Hyperparameter Tuning, Reg"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_83",
+        "jd_id_for_resume": "JD_EXTRA_011",
+        "label": "positive",
+        "score": 0.8593959808349609,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of experience designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV. Proven track record of delivering high-quality projects on time and within budget.\n\n**Skills:**\n\n• Python\n• PyTorch\n• Convolutional Neural Networks (CNNs)\n• Image Classification\n• Object Detection\n• OpenCV\n• Data Analysis\n• Algorithm Development\n• Soft"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_80",
+        "jd_id_for_resume": "JD_EXTRA_011",
+        "label": "positive",
+        "score": 0.8509239554405212,
+        "snippet": "Here is a synthetic resume for a Senior Computer Vision Engineer:\n\n**Summary:**\nHighly experienced computer vision engineer with 7+ years of experience in designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV. Proven track record of delivering high-quality projects on time and within budget.\n\n**Skills:**\n\n• Python\n• PyTorch\n• Convolutional Neural Networks (CNNs)\n• Image Classification\n• OpenCV\n• Transfer Learning\n• Fine-tuning pre-trained models\n• Reinfor"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_665",
+        "jd_id_for_resume": "JD_EXTRA_011",
+        "label": "partial",
+        "score": 0.8494592905044556,
+        "snippet": "Here's a rewritten synthetic resume for a Senior Computer Vision Engineer candidate:\n\n**Summary**\nResults-driven computer vision expert with 7+ years of experience in crafting AI-powered solutions. Proficient in Python, TensorFlow, and image processing techniques. Proven ability to deliver high-quality projects on time and within budget.\n\n**Expertise**\n\n• Python programming for data analysis and visualization\n• Computer vision applications using OpenCV and image processing libraries (e.g., Pillo"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • CNNs (Convolutional Neural Networks)\n  • Image Classification\n- Missing skills:\n  • Model Evaluation & Hyperparameter Tuning\n  • Software development life cycles and agile methodologies\n- Explanation: The candidate has a strong background in computer vision, with experience in designing, developing, and deploying deep learning-based models using PyTorch. However, they may need to develop their skills in model evaluation and hyperparameter tuning.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • CNNs (Convolutional Neural Networks)\n  • Image Classification\n  • Model Evaluation & Hyperparameter Tuning\n- Missing skills:\n  • Software development life cycles and agile methodologies\n- Explanation: The candidate has a strong background in computer vision, with experience in designing, developing, and deploying deep learning-based models using PyTorch. They also have experience in model evaluation and hyperparameter tuning.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • Convolutional Neural Networks (CNNs)\n  • Image Classification\n  • Object Detection\n  • OpenCV\n- Missing skills:\n  • Transfer Learning and Fine-tuning pre-trained models\n  • Reinforcement learning and generative adversarial networks (GANs)\n- Explanation: The candidate has a strong background in computer vision, with experience in designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV.\n- Rank agreement: AGREE\n\n**Candidate 4**\n- Match level: HIGH\n- Matched skills:\n  • Python\n  • PyTorch\n  • Convolutional Neural Networks (CNNs)\n  • Image Classification\n  • OpenCV\n  • Transfer Learning and Fine-tuning pre-trained models\n- Missing skills:\n  • Reinforcement learning and generative adversarial networks (GANs)\n- Explanation: The candidate has a strong background in computer vision, with experience in designing, developing, and deploying computer vision systems using Python, PyTorch, and OpenCV.\n- Rank agreement: AGREE\n\n**Candidate 5**\n- Match level: MEDIUM\n- Matched skills:\n  • Python programming for data analysis and visualization\n  • Computer vision applications using OpenCV and image processing libraries (e.g., Pillow)\n- Missing skills:\n  • PyTorch\n  • Convolutional Neural Networks (CNNs)\n  • Image Classification\n  • Transfer Learning and Fine-tuning pre-trained models\n  • Reinforcement learning and generative adversarial networks (GANs)\n- Explanation: The candidate has some experience in computer"
+  },
+  {
+    "jd_index": 17,
+    "jd_id": "JD_EXTRA_012",
+    "title": "Junior Generative AI Engineer",
+    "domain": "Generative AI Engineer",
+    "level": "Junior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_292",
+        "jd_id_for_resume": "JD_EXTRA_052",
+        "label": "positive",
+        "score": 0.8607945442199707,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior engineer with 1.5 years of experience working with Large Language Models (LLMs) and LangChain. Proficient in prompt engineering principles and practices, with a strong understanding of vector databases and data structures optimized for large-scale AI model training and deployment.\n\n**Skills:**\n\n• LLMs\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python\n• Java\n• C++\n•"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_88",
+        "jd_id_for_resume": "JD_EXTRA_012",
+        "label": "positive",
+        "score": 0.8560181260108948,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior generative AI engineer with 1.5 years of experience working on large language models, prompt engineering, and natural language processing techniques. Proficient in LangChain and vector databases, with a strong foundation in computer science and AI principles.\n\n**Skills:**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python programming\n"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_85",
+        "jd_id_for_resume": "JD_EXTRA_012",
+        "label": "positive",
+        "score": 0.8485036492347717,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior engineer with a strong foundation in computer science and AI principles. Proficient in LLMs, prompt engineering, and LangChain, with experience working on generative AI projects.\n\n**Skills:**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python programming language\n• Natural Language Processing (NLP) techniques\n• Cloud-based services (A"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_519",
+        "jd_id_for_resume": "JD_GENAI_1",
+        "label": "positive",
+        "score": 0.8452225923538208,
+        "snippet": "Here is a rewritten synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nResults-driven junior engineer with 18 months of experience in generative AI development. Proficient in Large Language Models, Natural Language Processing (NLP), and Python programming language. Strong understanding of cloud-based platforms like AWS and GCP for deploying AI models.\n\n**Skills:**\n\n* Large Language Models for text generation\n* NLP techniques for analyzing and processing natural language data\n* L"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_299",
+        "jd_id_for_resume": "JD_EXTRA_054",
+        "label": "positive",
+        "score": 0.8344733715057373,
+        "snippet": "Here is a synthetic resume for a Senior Generative AI Engineer:\n\n**Summary:**\nHighly experienced Generative AI Engineer with 7+ years of expertise in designing, developing, and deploying large-scale language models. Proven track record of improving AI model performance through prompt engineering and pipeline optimization.\n\n**Skills:**\n\n• Large Language Models (LLMs): BERT, RoBERTa\n• Vector Databases: Elasticsearch, Lucene\n• Prompt Engineering\n• LangChain-based pipelines\n• Python programming lang"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • LLMs\n  • Prompt Engineering\n  • LangChain\n• Vector Databases\n- Missing skills:\n  • None mentioned\n- Explanation: The candidate has a strong background in generative AI, with experience working with LLMs and LangChain. Their summary highlights their proficiency in prompt engineering and vector databases.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain\n• Vector Databases\n• Python programming language\n- Missing skills:\n  • None mentioned\n- Explanation: The candidate has a solid foundation in generative AI, with experience working on LLMs and prompt engineering. Their summary highlights their proficiency in LangChain and vector databases.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: MEDIUM\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain\n• Vector Databases\n• Python programming language\n• Natural Language Processing (NLP) techniques\n- Missing skills:\n  • Cloud-based services (AWS, Google Cloud, etc.)\n• Machine learning algorithms and their applications in AI-generated content\n- Explanation: The candidate has a good background in generative AI, with experience working on LLMs and prompt engineering. However, they lack experience with cloud-based services and machine learning algorithms.\n- Rank agreement: DISAGREE (should be ranked lower due to missing skills)\n\n**Candidate 4**\n- Match level: MEDIUM\n- Matched skills:\n  • Large Language Models for text generation\n• NLP techniques for analyzing and processing natural language data\n• Python programming language\n• Cloud-based platforms like AWS and GCP for deploying AI models\n- Missing skills:\n  • LangChain\n• Vector Databases\n• Prompt Engineering\n- Explanation: The candidate has some relevant experience in generative AI, but lacks key skills such as LangChain, vector databases, and prompt engineering.\n- Rank agreement: DISAGREE (should be ranked lower due to missing skills)\n\n**Candidate 5**\n- Match level: LOW\n- Matched skills:\n  • None mentioned\n• Large Language Models for text generation is not directly applicable to the Junior Generative AI Engineer role\n- Missing skills:\n  • All required and nice-to-have skills, including prompt engineering, LangChain, vector databases, and more\n- Explanation: The candidate has a background in generative AI, but it's at a senior level and doesn't match the requirements of the Junior Generative AI Engineer role. They lack all the necessary skills for the position.\n- Rank agreement: DISAGREE (should be ranked much lower due to missing skills)"
+  },
+  {
+    "jd_index": 18,
+    "jd_id": "JD_EXTRA_013",
+    "title": "Mid-level Generative AI Engineer",
+    "domain": "Generative AI Engineer",
+    "level": "Mid-level",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_294",
+        "jd_id_for_resume": "JD_EXTRA_053",
+        "label": "positive",
+        "score": 0.8215340971946716,
+        "snippet": "Here is a synthetic resume for a Mid-level Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented generative AI engineer with 5+ years of experience designing and developing large language models, prompt engineering, and integrating LangChain into AI pipelines. Proven track record of delivering high-quality projects and collaborating effectively with cross-functional teams.\n\n**Skills:**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain Integration\n• Vector Data"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_297",
+        "jd_id_for_resume": "JD_EXTRA_053",
+        "label": "positive",
+        "score": 0.8141986131668091,
+        "snippet": "Here is a synthetic resume for a Mid-level Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented generative AI engineer with 5+ years of experience designing and developing large language models, prompt engineering, and integrating LangChain into AI pipelines. Proficient in Python, Java, and C++, with expertise in machine learning concepts, natural language processing, and vector databases.\n\n**Skills:**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain Integra"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_292",
+        "jd_id_for_resume": "JD_EXTRA_052",
+        "label": "positive",
+        "score": 0.8119527101516724,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior engineer with 1.5 years of experience working with Large Language Models (LLMs) and LangChain. Proficient in prompt engineering principles and practices, with a strong understanding of vector databases and data structures optimized for large-scale AI model training and deployment.\n\n**Skills:**\n\n• LLMs\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python\n• Java\n• C++\n•"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_295",
+        "jd_id_for_resume": "JD_EXTRA_053",
+        "label": "partial",
+        "score": 0.8111882209777832,
+        "snippet": "Here's a synthetic resume for a Mid-level Generative AI Engineer:\n\n**Summary**\nHighly motivated and detail-oriented generative AI engineer with 5 years of experience in developing large language models, integrating LangChain into AI pipelines, and optimizing vector databases. Proficient in Python, Java, and C++ programming languages.\n\n**Skills**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain Integration\n• Vector Databases\n• Machine Learning Concepts (Deep Learning Architectures"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_93",
+        "jd_id_for_resume": "JD_EXTRA_013",
+        "label": "positive",
+        "score": 0.8098745346069336,
+        "snippet": "Here is a synthetic resume for a Mid-level Generative AI Engineer:\n\n**Summary:**\nHighly motivated and experienced generative AI engineer with 5+ years of experience developing large-scale language models, prompt engineering solutions, and vector databases. Proficient in Python, Java, TensorFlow, PyTorch, Elasticsearch, Apache Cassandra, and LangChain.\n\n**Skills:**\n\n• Large-scale Language Models (LLMs)\n• Prompt Engineering\n• LangChain\n• Vector Databases (Elasticsearch, Apache Cassandra)\n• Deep Le"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1**\n- Match level: HIGH\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain Integration\n  • Vector Data\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate's resume highlights their experience in designing and developing large language models, prompt engineering, and integrating LangChain into AI pipelines. Their summary and skills section align well with the job requirements.\n- Rank agreement: AGREE\n\n**Candidate 2**\n- Match level: HIGH\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain Integration\n  • Vector Databases\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate's resume showcases their experience in designing and developing large language models, prompt engineering, and integrating LangChain into AI pipelines. Their summary and skills section align well with the job requirements.\n- Rank agreement: AGREE\n\n**Candidate 3**\n- Match level: MEDIUM\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain\n  • Vector Databases\n  • Python\n  • Java\n  • C++\n- Missing skills:\n  • Experience in developing and deploying large-scale LLMs and prompt engineering solutions\n  • Knowledge of software development methodologies like Agile or Scrum\n- Explanation: This candidate's resume highlights their experience working with Large Language Models (LLMs) and LangChain, but lacks experience in developing and deploying large-scale LLMs and prompt engineering solutions. Their summary and skills section align partially with the job requirements.\n- Rank agreement: DISAGREE\n\n**Candidate 4**\n- Match level: MEDIUM\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain Integration\n  • Vector Databases\n  • Machine Learning Concepts (Deep Learning Architectures)\n- Missing skills:\n  • Experience in developing and deploying large-scale LLMs and prompt engineering solutions\n  • Knowledge of software development methodologies like Agile or Scrum\n- Explanation: This candidate's resume highlights their experience developing large language models, integrating LangChain into AI pipelines, and optimizing vector databases. However, they lack experience in developing and deploying large-scale LLMs and prompt engineering solutions.\n- Rank agreement: DISAGREE\n\n**Candidate 5**\n- Match level: HIGH\n- Matched skills:\n  • Large-scale Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain\n  • Vector Databases (Elasticsearch, Apache Cassandra)\n  • Deep Learning Architectures (TensorFlow, PyTorch)\n- Missing skills:\n  • None mentioned\n- Explanation: This candidate's resume showcases their experience developing large-scale language models, prompt engineering solutions, and vector databases. Their summary and skills section align well with the"
+  },
+  {
+    "jd_index": 19,
+    "jd_id": "JD_EXTRA_014",
+    "title": "Senior Generative AI Engineer",
+    "domain": "Generative AI Engineer",
+    "level": "Senior",
+    "retrieved_resumes": [
+      {
+        "rank": 1,
+        "resume_id": "R_292",
+        "jd_id_for_resume": "JD_EXTRA_052",
+        "label": "positive",
+        "score": 0.8477476835250854,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior engineer with 1.5 years of experience working with Large Language Models (LLMs) and LangChain. Proficient in prompt engineering principles and practices, with a strong understanding of vector databases and data structures optimized for large-scale AI model training and deployment.\n\n**Skills:**\n\n• LLMs\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python\n• Java\n• C++\n•"
+      },
+      {
+        "rank": 2,
+        "resume_id": "R_299",
+        "jd_id_for_resume": "JD_EXTRA_054",
+        "label": "positive",
+        "score": 0.8335378766059875,
+        "snippet": "Here is a synthetic resume for a Senior Generative AI Engineer:\n\n**Summary:**\nHighly experienced Generative AI Engineer with 7+ years of expertise in designing, developing, and deploying large-scale language models. Proven track record of improving AI model performance through prompt engineering and pipeline optimization.\n\n**Skills:**\n\n• Large Language Models (LLMs): BERT, RoBERTa\n• Vector Databases: Elasticsearch, Lucene\n• Prompt Engineering\n• LangChain-based pipelines\n• Python programming lang"
+      },
+      {
+        "rank": 3,
+        "resume_id": "R_85",
+        "jd_id_for_resume": "JD_EXTRA_012",
+        "label": "positive",
+        "score": 0.8258395195007324,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior engineer with a strong foundation in computer science and AI principles. Proficient in LLMs, prompt engineering, and LangChain, with experience working on generative AI projects.\n\n**Skills:**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python programming language\n• Natural Language Processing (NLP) techniques\n• Cloud-based services (A"
+      },
+      {
+        "rank": 4,
+        "resume_id": "R_88",
+        "jd_id_for_resume": "JD_EXTRA_012",
+        "label": "positive",
+        "score": 0.8238518238067627,
+        "snippet": "Here is a synthetic resume for a Junior Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented junior generative AI engineer with 1.5 years of experience working on large language models, prompt engineering, and natural language processing techniques. Proficient in LangChain and vector databases, with a strong foundation in computer science and AI principles.\n\n**Skills:**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain\n• Vector Databases\n• Python programming\n"
+      },
+      {
+        "rank": 5,
+        "resume_id": "R_297",
+        "jd_id_for_resume": "JD_EXTRA_053",
+        "label": "positive",
+        "score": 0.8188376426696777,
+        "snippet": "Here is a synthetic resume for a Mid-level Generative AI Engineer:\n\n**Summary:**\nHighly motivated and detail-oriented generative AI engineer with 5+ years of experience designing and developing large language models, prompt engineering, and integrating LangChain into AI pipelines. Proficient in Python, Java, and C++, with expertise in machine learning concepts, natural language processing, and vector databases.\n\n**Skills:**\n\n• Large Language Models (LLMs)\n• Prompt Engineering\n• LangChain Integra"
+      }
+    ],
+    "llm_explanation": "Here are the analyses for each candidate:\n\n**Candidate 1:**\n- Match level: MEDIUM\n- Matched skills:\n  • LLMs\n  • Prompt Engineering\n  • LangChain\n- Missing skills:\n  • Vector databases (only mentioned as a concept, not as an implemented skill)\n  • NLP concepts (not explicitly stated)\n- Explanation: This candidate has some relevant experience and skills, but lacks the depth of knowledge and specific implementation details required for this role.\n- Rank agreement: DISAGREE (should be ranked lower due to missing skills)\n\n**Candidate 2:**\n- Match level: HIGH\n- Matched skills:\n  • Large Language Models (LLMs): BERT, RoBERTa\n  • Vector Databases: Elasticsearch, Lucene\n  • Prompt Engineering\n  • LangChain-based pipelines\n- Missing skills:\n  • None significant\n- Explanation: This candidate has a strong track record of experience and specific implementation details that align well with the job requirements.\n- Rank agreement: AGREE (should be ranked higher due to relevant experience and skills)\n\n**Candidate 3:**\n- Match level: MEDIUM\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain\n  • Vector Databases\n- Missing skills:\n  • NLP concepts (not explicitly stated)\n  • Cloud-based services (not mentioned as an implemented skill)\n- Explanation: This candidate has some relevant experience and skills, but lacks the depth of knowledge in specific areas required for this role.\n- Rank agreement: DISAGREE (should be ranked lower due to missing skills)\n\n**Candidate 4:**\n- Match level: MEDIUM\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain\n  • Vector Databases\n- Missing skills:\n  • NLP concepts (not explicitly stated)\n  • Cloud-based services (not mentioned as an implemented skill)\n- Explanation: This candidate has some relevant experience and skills, but lacks the depth of knowledge in specific areas required for this role.\n- Rank agreement: DISAGREE (should be ranked lower due to missing skills)\n\n**Candidate 5:**\n- Match level: HIGH\n- Matched skills:\n  • Large Language Models (LLMs)\n  • Prompt Engineering\n  • LangChain Integration\n  • Python, Java, and C++ programming languages\n- Missing skills:\n  • None significant\n- Explanation: This candidate has a strong track record of experience and specific implementation details that align well with the job requirements.\n- Rank agreement: AGREE (should be ranked higher due to relevant experience and skills)"
+  }
+]

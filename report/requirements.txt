@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+tqdm
+python-dotenv
+
+sentence-transformers
+faiss-cpu
+
+matplotlib
+openpyxl
+
+requests
